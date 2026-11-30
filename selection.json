@@ -1,8 +1,56 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T05:17:00Z",
-  "intro": "Dix titres à voir chez toi ce dimanche 29 novembre : Marty Supreme et Hamnet sur Canal+, Dunkerque sur Netflix, Un amour impossible gratuit sur Arte.tv et le polar polonais La Loi de la bête.",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:18:01Z",
+  "intro": "Dix titres à voir chez toi ce lundi 30 novembre : L'Odyssée de Nolan en VOD, Je suis toujours là gratuit sur Arte.tv, Le Gâteau du président sur Canal+, Mars Express sur Netflix et Skyfall ce soir sur France 3.",
   "items": [
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "L'Odyssée",
+      "year": 2026,
+      "director": "Christopher Nolan",
+      "genre": "Épopée",
+      "where": "VOD · achat depuis le 17 novembre",
+      "why": "Matt Damon en Ulysse face aux dieux, aux monstres et à la mer : Nolan transforme Homère en grand spectacle sensoriel, le film événement de l'année désormais à la maison.",
+      "scores": {
+        "allocinePresse": 4.1,
+        "allocineSpect": 4.3,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Je suis toujours là",
+      "year": 2024,
+      "director": "Walter Salles",
+      "genre": "Drame historique",
+      "where": "Arte.tv (gratuit) · jusqu'au 22 décembre",
+      "why": "Sous la dictature brésilienne, une mère de famille cherche la vérité après l'enlèvement de son mari : un récit intime et digne, Oscar du meilleur film international, porté par une Fernanda Torres magistrale.",
+      "scores": {
+        "allocinePresse": 4.2,
+        "allocineSpect": 4.2,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Le Gâteau du président",
+      "year": 2025,
+      "director": "Hasan Hadi",
+      "genre": "Drame",
+      "where": "Canal+",
+      "why": "Dans l'Irak de Saddam Hussein sous embargo, une fillette doit trouver de quoi faire un gâteau pour l'anniversaire du dictateur : une pépite Caméra d'or, à la fois tendre et glaçante.",
+      "scores": {
+        "allocinePresse": 4,
+        "allocineSpect": 4.1,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -10,8 +58,8 @@
       "year": 2025,
       "director": "Josh Safdie",
       "genre": "Comédie dramatique",
-      "where": "Canal+ · depuis le 10 novembre",
-      "why": "Timothée Chalamet en génie du ping-pong arnaqueur dans le New York des années 50 : une course effrénée et drôle, portée par une énergie folle.",
+      "where": "Canal+",
+      "why": "Timothée Chalamet en champion de ping-pong prêt à toutes les combines dans le New York des années 50 : une course effrénée, drôle et nerveuse.",
       "scores": {
         "allocinePresse": 4.2,
         "allocineSpect": 3.8,
@@ -22,14 +70,14 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Hamnet",
-      "year": 2025,
-      "director": "Chloé Zhao",
-      "genre": "Drame",
-      "where": "Canal+",
-      "why": "Jessie Buckley et Paul Mescal dans la famille de Shakespeare, frappée par le deuil qui inspirera Hamlet : un film bouleversant, à garder pour une soirée calme.",
+      "title": "Mars Express",
+      "year": 2023,
+      "director": "Jérémie Périn",
+      "genre": "Animation, SF",
+      "where": "Netflix · depuis le 22 novembre",
+      "why": "Une détective privée et son coéquipier androïde enquêtent sur Mars au XXIIIe siècle : un polar cyberpunk français d'une ambition visuelle rare, à réserver aux ados et aux adultes.",
       "scores": {
-        "allocinePresse": 3.8,
+        "allocinePresse": 4,
         "allocineSpect": 4.1,
         "senscritique": null,
         "telerama": null
@@ -38,31 +86,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Juste une illusion",
-      "year": 2026,
-      "director": "Olivier Nakache, Éric Toledano",
-      "genre": "Comédie dramatique",
-      "where": "Canal+ · VOD",
-      "why": "Une famille de banlieue en 1985, un ado amoureux qui prépare sa bar-mitsva, Camille Cottin et Louis Garrel en parents : la chronique tendre et nostalgique des auteurs d'Intouchables.",
+      "title": "Skyfall",
+      "year": 2012,
+      "director": "Sam Mendes",
+      "genre": "Espionnage",
+      "where": "France 3 · ce soir à 21 h 10",
+      "why": "Daniel Craig face à un Javier Bardem inquiétant et à son passé avec M : l'un des James Bond les plus beaux et les plus mélancoliques, idéal pour un lundi soir.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": 6.7,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Quasimodo, l'âme de Paris",
-      "year": 2026,
-      "director": "Jean-François Richet",
-      "genre": "Drame historique",
-      "where": "Netflix · depuis le 27 novembre",
-      "why": "Vincent Cassel en tailleur de pierre bossu dans le Paris de 1830 : la grande fresque française de Netflix, à découvrir ce week-end.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
+        "allocinePresse": 4,
+        "allocineSpect": 4.2,
         "senscritique": null,
         "telerama": null
       }
@@ -70,79 +102,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Send Help",
-      "year": 2026,
-      "director": "Sam Raimi",
-      "genre": "Comédie horrifique",
-      "where": "Disney+",
-      "why": "Une employée méprisée et son patron odieux échouent sur une île, et les rôles s'inversent : Sam Raimi retrouve son humour noir, avec Rachel McAdams déchaînée.",
+      "title": "La Valse des pantins",
+      "year": 1983,
+      "director": "Martin Scorsese",
+      "genre": "Comédie noire",
+      "where": "France.tv (gratuit) · collection Robert De Niro",
+      "why": "Robert De Niro en aspirant comique prêt à kidnapper son idole de la télé pour percer : une satire grinçante de la célébrité, longtemps méconnue et toujours d'actualité.",
       "scores": {
-        "allocinePresse": 3.4,
-        "allocineSpect": 3.4,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Undertone",
-      "year": 2025,
-      "director": "Ian Tuason",
-      "genre": "Horreur",
-      "where": "VOD · location depuis le 19 novembre",
-      "why": "Une animatrice de podcast paranormal reçoit d'étranges enregistrements : un huis clos minimaliste où tout passe par le son, à voir au casque, lumières éteintes.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Dunkerque",
-      "year": 2017,
-      "director": "Christopher Nolan",
-      "genre": "Guerre",
-      "where": "Netflix · HBO Max",
-      "why": "L'évacuation de 1940 racontée par la terre, la mer et les airs, à trois vitesses : un tour de force sensoriel de Nolan, presque sans dialogues.",
-      "scores": {
-        "allocinePresse": 4.1,
-        "allocineSpect": 3.9,
-        "senscritique": 6.9,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Un amour impossible",
-      "year": 2018,
-      "director": "Catherine Corsini",
-      "genre": "Drame",
-      "where": "Arte.tv (gratuit)",
-      "why": "Virginie Efira traverse quarante ans d'une passion destructrice et du combat d'une mère pour sa fille, d'après Christine Angot : une pépite intense, offerte en replay.",
-      "scores": {
-        "allocinePresse": 3.7,
-        "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "La Loi de la bête",
-      "year": 2026,
-      "director": "Kasper Bajon",
-      "genre": "Polar",
-      "where": "Netflix · depuis le 18 novembre",
-      "why": "La Pologne face à la libération d'un tueur d'enfants qui a purgé sa peine : une mini-série sombre, inspirée d'une affaire réelle, sur ce que la justice doit aux monstres.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
+        "allocinePresse": 5,
+        "allocineSpect": 4.1,
         "senscritique": null,
         "telerama": null
       }
@@ -155,7 +123,39 @@
       "director": "Silka Luisa",
       "genre": "SF",
       "where": "Prime Video · depuis le 25 novembre",
-      "why": "Michelle Yeoh et Hunter Schafer dans l'univers de Blade Runner, cinquante ans après 2049 : toute la saison est disponible pour un dimanche SF.",
+      "why": "Michelle Yeoh et Hunter Schafer dans l'univers de Blade Runner, cinquante ans après 2049 : une mini-série complète à enchaîner en quelques soirées.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "12 12 12",
+      "year": 2026,
+      "director": "Dudi Appleton, Jim Keeble",
+      "genre": "Thriller, casse",
+      "where": "Apple TV · un épisode chaque vendredi",
+      "why": "Jamie Dornan en braqueur rangé traqué par Anthony Mackie en agent du FBI, avec Agathe Rousselle et Jeanne Balibar : un thriller à rebondissements, à suivre jusqu'à Noël.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "Singapura",
+      "year": 2026,
+      "director": "Elsa Marpeau",
+      "genre": "Polar",
+      "where": "Canal+ · 6 épisodes",
+      "why": "Un meurtre fissure la communauté des expatriés français de Singapour : une série d'atmosphère, portée par Naïlia Harzoune et Ariane Labed, qui regarde aussi le sort des employées de maison.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
