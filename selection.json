@@ -1,8 +1,40 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T05:16:00Z",
-  "intro": "Dix titres à voir chez toi ce mardi 1er décembre : Trinity et la saison 5 de Fargo débarquent sur Netflix, Possible Love de Lee Chang-dong, Chinatown gratuit sur Arte.tv et Source Code ce soir sur Ciné+ Frisson.",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:16:03Z",
+  "intro": "Dix titres à voir chez toi ce mercredi 2 décembre : Materialists arrive sur Netflix, Marty Supreme et Le Règne animal sur Canal+, et un grand western d'Anthony Mann gratuit sur Arte.tv.",
   "items": [
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Marty Supreme",
+      "year": 2025,
+      "director": "Josh Safdie",
+      "genre": "Comédie dramatique",
+      "where": "Canal+",
+      "why": "Timothée Chalamet en joueur de ping-pong prêt à tout pour devenir champion dans le New York des années 50 : un film nerveux, drôle et épuisant au meilleur sens du terme.",
+      "scores": {
+        "allocinePresse": 4.2,
+        "allocineSpect": 3.8,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Materialists",
+      "year": 2025,
+      "director": "Celine Song",
+      "genre": "Romance",
+      "where": "Netflix · depuis aujourd'hui",
+      "why": "Dakota Johnson en entremetteuse new-yorkaise tiraillée entre un riche prétendant (Pedro Pascal) et son ex fauché (Chris Evans) : une comédie romantique qui parle franchement d'argent et d'amour.",
+      "scores": {
+        "allocinePresse": 3,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -10,7 +42,7 @@
       "year": 2026,
       "director": "Christopher Nolan",
       "genre": "Épopée",
-      "where": "VOD · achat depuis le 17 novembre",
+      "where": "VOD · achat",
       "why": "Matt Damon en Ulysse dans le grand spectacle mythologique de Nolan : de quoi transformer le salon en salle de cinéma pour une soirée d'aventure.",
       "scores": {
         "allocinePresse": 4.1,
@@ -22,15 +54,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Possible Love",
-      "year": 2026,
-      "director": "Lee Chang-dong",
-      "genre": "Drame",
-      "where": "Netflix",
-      "why": "Le retour de l'auteur de Burning, Lion d'argent à Venise : deux couples que tout sépare se rencontrent autour d'un documentaire sur une grève brisée. Long, ample et bouleversant.",
+      "title": "Le Règne animal",
+      "year": 2023,
+      "director": "Thomas Cailley",
+      "genre": "Fantastique",
+      "where": "Canal+",
+      "why": "Romain Duris cherche sa femme mutante dans les forêts landaises pendant que leur fils commence à changer à son tour : un film de genre français ambitieux et très émouvant.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
+        "allocinePresse": 4.3,
+        "allocineSpect": 3.9,
         "senscritique": null,
         "telerama": null
       }
@@ -38,14 +70,14 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Rental Family – Dans la vie des autres",
-      "year": 2025,
-      "director": "Hikari",
-      "genre": "Comédie dramatique",
-      "where": "Disney+",
-      "why": "Brendan Fraser en acteur américain à Tokyo, loué pour jouer des rôles dans la vie de vrais clients : une comédie douce et touchante, très appréciée du public.",
+      "title": "Mars Express",
+      "year": 2023,
+      "director": "Jérémie Périn",
+      "genre": "Animation, SF",
+      "where": "Netflix",
+      "why": "Une détective et son coéquipier androïde enquêtent sur une disparition dans une colonie martienne : une pépite d'animation française, polar cyberpunk adulte et superbe.",
       "scores": {
-        "allocinePresse": 2.9,
+        "allocinePresse": 4,
         "allocineSpect": 4.1,
         "senscritique": null,
         "telerama": null
@@ -70,63 +102,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Le Gâteau du président",
-      "year": 2025,
-      "director": "Hasan Hadi",
-      "genre": "Drame",
-      "where": "Canal+",
-      "why": "Une fillette irakienne sous embargo doit trouver de quoi préparer un gâteau pour l'anniversaire de Saddam Hussein : une Caméra d'or tendre et glaçante à la fois.",
-      "scores": {
-        "allocinePresse": 4,
-        "allocineSpect": 4.1,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Quasimodo, l'âme de Paris",
-      "year": 2026,
-      "director": "Jean-François Richet",
-      "genre": "Drame historique",
-      "where": "Netflix · depuis le 27 novembre",
-      "why": "Vincent Cassel en tailleur de pierre de Notre-Dame qui aurait pu inspirer Victor Hugo : une relecture sombre et spectaculaire du mythe, loin du dessin animé.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Source Code",
-      "year": 2011,
-      "director": "Duncan Jones",
-      "genre": "SF, thriller",
-      "where": "Ciné+ Frisson (Canal+) · ce soir à 20 h 50",
-      "why": "Jake Gyllenhaal revit en boucle les huit dernières minutes avant l'explosion d'un train pour démasquer le poseur de bombe : un thriller malin et haletant, parfait pour un mardi soir.",
-      "scores": {
-        "allocinePresse": 3.3,
-        "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Chinatown",
-      "year": 1974,
-      "director": "Roman Polanski",
-      "genre": "Film noir",
+      "title": "L'Homme de la plaine",
+      "year": 1955,
+      "director": "Anthony Mann",
+      "genre": "Western",
       "where": "Arte.tv (gratuit)",
-      "why": "Jack Nicholson en détective privé pris dans une affaire de détournement d'eau à Los Angeles, face à Faye Dunaway : le grand classique du néo-noir des années 70, à (re)voir gratuitement.",
+      "why": "James Stewart traque ceux qui ont vendu des fusils aux Apaches et se heurte à un clan de grands propriétaires : le dernier et l'un des plus beaux westerns du duo Mann-Stewart.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
+        "allocinePresse": 5,
+        "allocineSpect": 3.8,
         "senscritique": null,
         "telerama": null
       }
@@ -138,7 +122,7 @@
       "year": 2026,
       "director": "Jed Mercurio",
       "genre": "Thriller politique",
-      "where": "Netflix · depuis aujourd'hui",
+      "where": "Netflix",
       "why": "Le créateur de Bodyguard retrouve Richard Madden, avec Gugu Mbatha-Raw, pour un thriller de crise nucléaire en sept épisodes : le binge de la semaine.",
       "scores": {
         "allocinePresse": null,
@@ -150,12 +134,28 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Fargo",
-      "year": 2014,
-      "director": "Noah Hawley",
-      "genre": "Polar, humour noir",
-      "where": "Netflix · saison 5 depuis aujourd'hui",
-      "why": "Juno Temple en mère au foyer au passé trouble et Jon Hamm en shérif inquiétant : une saison indépendante des autres, drôle et violente, qui se regarde sans avoir vu les précédentes.",
+      "title": "Blade Runner 2099",
+      "year": 2026,
+      "director": "Silka Luisa",
+      "genre": "SF",
+      "where": "Prime Video · depuis le 25 novembre",
+      "why": "Cinquante ans après Blade Runner 2049, une réplicante en fin de vie (Michelle Yeoh) au cœur d'une nouvelle intrigue : huit épisodes pour retrouver l'univers de Philip K. Dick.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "Time",
+      "year": 2021,
+      "director": "Jimmy McGovern",
+      "genre": "Drame carcéral",
+      "where": "Canal+ · saisons 1 et 2",
+      "why": "Chaque saison suit en trois épisodes des détenus d'une prison britannique : une anthologie dure, humaine et magistralement jouée, avec Sean Bean et Stephen Graham puis Jodie Whittaker.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
