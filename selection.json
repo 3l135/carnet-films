@@ -1,8 +1,24 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T05:16:03Z",
-  "intro": "Dix titres à voir chez toi ce mercredi 2 décembre : Materialists arrive sur Netflix, Marty Supreme et Le Règne animal sur Canal+, et un grand western d'Anthony Mann gratuit sur Arte.tv.",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T05:16:43Z",
+  "intro": "Dix titres à voir chez toi ce jeudi 3 décembre : Orgueil et préjugés arrive sur Netflix avec Fargo saison 5, et Arte.tv offre Flow, Le Mépris et Un amour impossible gratuitement.",
   "items": [
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Materialists",
+      "year": 2025,
+      "director": "Celine Song",
+      "genre": "Romance",
+      "where": "Netflix",
+      "why": "Dakota Johnson en entremetteuse new-yorkaise tiraillée entre un riche prétendant et son ex fauché : une comédie romantique lucide sur l'argent et le couple, arrivée hier sur Netflix.",
+      "scores": {
+        "allocinePresse": 3,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -11,26 +27,10 @@
       "director": "Josh Safdie",
       "genre": "Comédie dramatique",
       "where": "Canal+",
-      "why": "Timothée Chalamet en joueur de ping-pong prêt à tout pour devenir champion dans le New York des années 50 : un film nerveux, drôle et épuisant au meilleur sens du terme.",
+      "why": "Timothée Chalamet en champion de ping-pong prêt à toutes les combines dans le New York des années 50 : un film survolté qui ne laisse jamais respirer.",
       "scores": {
         "allocinePresse": 4.2,
         "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Materialists",
-      "year": 2025,
-      "director": "Celine Song",
-      "genre": "Romance",
-      "where": "Netflix · depuis aujourd'hui",
-      "why": "Dakota Johnson en entremetteuse new-yorkaise tiraillée entre un riche prétendant (Pedro Pascal) et son ex fauché (Chris Evans) : une comédie romantique qui parle franchement d'argent et d'amour.",
-      "scores": {
-        "allocinePresse": 3,
-        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -42,8 +42,8 @@
       "year": 2026,
       "director": "Christopher Nolan",
       "genre": "Épopée",
-      "where": "VOD · achat",
-      "why": "Matt Damon en Ulysse dans le grand spectacle mythologique de Nolan : de quoi transformer le salon en salle de cinéma pour une soirée d'aventure.",
+      "where": "VOD · achat ou location",
+      "why": "Matt Damon en Ulysse dans la fresque mythologique de Nolan, désormais aussi en location : à enchaîner avec Le Mépris pour une soirée Homère.",
       "scores": {
         "allocinePresse": 4.1,
         "allocineSpect": 4.3,
@@ -54,46 +54,14 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Le Règne animal",
-      "year": 2023,
-      "director": "Thomas Cailley",
-      "genre": "Fantastique",
-      "where": "Canal+",
-      "why": "Romain Duris cherche sa femme mutante dans les forêts landaises pendant que leur fils commence à changer à son tour : un film de genre français ambitieux et très émouvant.",
+      "title": "Flow, le chat qui n'avait plus peur de l'eau",
+      "year": 2024,
+      "director": "Gints Zilbalodis",
+      "genre": "Animation",
+      "where": "Arte.tv (gratuit)",
+      "why": "Un chat solitaire embarque avec d'autres animaux sur un bateau pendant qu'une crue engloutit le monde : un conte sans dialogues, beau à couper le souffle, Oscar du meilleur film d'animation.",
       "scores": {
         "allocinePresse": 4.3,
-        "allocineSpect": 3.9,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Mars Express",
-      "year": 2023,
-      "director": "Jérémie Périn",
-      "genre": "Animation, SF",
-      "where": "Netflix",
-      "why": "Une détective et son coéquipier androïde enquêtent sur une disparition dans une colonie martienne : une pépite d'animation française, polar cyberpunk adulte et superbe.",
-      "scores": {
-        "allocinePresse": 4,
-        "allocineSpect": 4.1,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Je suis toujours là",
-      "year": 2024,
-      "director": "Walter Salles",
-      "genre": "Drame historique",
-      "where": "Arte.tv (gratuit) · jusqu'au 22 décembre",
-      "why": "Une mère de famille tient tête à la dictature brésilienne après la disparition de son mari : un film digne et poignant, Oscar du meilleur film international.",
-      "scores": {
-        "allocinePresse": 4.2,
         "allocineSpect": 4.2,
         "senscritique": null,
         "telerama": null
@@ -102,28 +70,60 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "L'Homme de la plaine",
-      "year": 1955,
-      "director": "Anthony Mann",
-      "genre": "Western",
+      "title": "Un amour impossible",
+      "year": 2018,
+      "director": "Catherine Corsini",
+      "genre": "Drame",
       "where": "Arte.tv (gratuit)",
-      "why": "James Stewart traque ceux qui ont vendu des fusils aux Apaches et se heurte à un clan de grands propriétaires : le dernier et l'un des plus beaux westerns du duo Mann-Stewart.",
+      "why": "Virginie Efira bouleversante en mère célibataire liée sur des décennies à un homme qui refuse de l'épouser : une adaptation de Christine Angot pudique et implacable.",
       "scores": {
-        "allocinePresse": 5,
+        "allocinePresse": 3.7,
         "allocineSpect": 3.8,
         "senscritique": null,
         "telerama": null
       }
     },
     {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Mulholland Drive",
+      "year": 2001,
+      "director": "David Lynch",
+      "genre": "Thriller, mystère",
+      "where": "Canal+",
+      "why": "Une jeune actrice et une femme amnésique s'enfoncent dans les rêves et les cauchemars d'Hollywood : le chef-d'œuvre hypnotique de Lynch, qu'on revoit toujours avec un vertige nouveau.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": 4,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Le Mépris",
+      "year": 1963,
+      "director": "Jean-Luc Godard",
+      "genre": "Drame",
+      "where": "Arte.tv (gratuit)",
+      "why": "Bardot, Piccoli et Fritz Lang à Capri, sur le tournage d'une adaptation de l'Odyssée : un couple se défait sous la musique de Delerue, un classique absolu à voir en couleurs éclatantes.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": 3.4,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
       "type": "tv",
       "tmdbId": null,
-      "title": "Trinity",
-      "year": 2026,
-      "director": "Jed Mercurio",
-      "genre": "Thriller politique",
-      "where": "Netflix",
-      "why": "Le créateur de Bodyguard retrouve Richard Madden, avec Gugu Mbatha-Raw, pour un thriller de crise nucléaire en sept épisodes : le binge de la semaine.",
+      "title": "Fargo",
+      "year": 2014,
+      "director": "Noah Hawley",
+      "genre": "Polar, humour noir",
+      "where": "Netflix · saison 5 depuis le 1er décembre",
+      "why": "Juno Temple en mère de famille au passé trouble traquée par Jon Hamm, shérif tyrannique du Dakota du Nord : une saison 5 parmi les meilleures, qui se regarde sans connaître les précédentes.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -134,12 +134,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Blade Runner 2099",
+      "title": "Orgueil et préjugés",
       "year": 2026,
-      "director": "Silka Luisa",
-      "genre": "SF",
-      "where": "Prime Video · depuis le 25 novembre",
-      "why": "Cinquante ans après Blade Runner 2049, une réplicante en fin de vie (Michelle Yeoh) au cœur d'une nouvelle intrigue : huit épisodes pour retrouver l'univers de Philip K. Dick.",
+      "director": "Dolly Alderton",
+      "genre": "Romance, époque",
+      "where": "Netflix · depuis aujourd'hui",
+      "why": "Emma Corrin en Elizabeth Bennet et Jack Lowden en Darcy dans une nouvelle mini-série écrite par Dolly Alderton : le Jane Austen idéal pour les soirées d'hiver.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -150,12 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Time",
-      "year": 2021,
-      "director": "Jimmy McGovern",
-      "genre": "Drame carcéral",
-      "where": "Canal+ · saisons 1 et 2",
-      "why": "Chaque saison suit en trois épisodes des détenus d'une prison britannique : une anthologie dure, humaine et magistralement jouée, avec Sean Bean et Stephen Graham puis Jodie Whittaker.",
+      "title": "Bad Monkey",
+      "year": 2024,
+      "director": "Bill Lawrence",
+      "genre": "Comédie policière",
+      "where": "Apple TV · saison 2 depuis le 2 décembre",
+      "why": "Vince Vaughn reprend son rôle d'ex-flic bavard reconverti en inspecteur sanitaire en Floride, d'après Carl Hiaasen : du polar ensoleillé, drôle et décontracté.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
