@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T05:16:43Z",
-  "intro": "Dix titres à voir chez toi ce jeudi 3 décembre : Orgueil et préjugés arrive sur Netflix avec Fargo saison 5, et Arte.tv offre Flow, Le Mépris et Un amour impossible gratuitement.",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:15:32Z",
+  "intro": "Dix titres à voir chez toi ce vendredi 4 décembre : le Pixar Jumpers arrive sur Disney+, Bérénice Bejo est Alice Guy sur HBO Max, et Arte.tv offre Chinatown et Slumdog Millionaire.",
   "items": [
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Materialists",
-      "year": 2025,
-      "director": "Celine Song",
-      "genre": "Romance",
-      "where": "Netflix",
-      "why": "Dakota Johnson en entremetteuse new-yorkaise tiraillée entre un riche prétendant et son ex fauché : une comédie romantique lucide sur l'argent et le couple, arrivée hier sur Netflix.",
+      "title": "Jumpers",
+      "year": 2026,
+      "director": "Daniel Chong",
+      "genre": "Animation",
+      "where": "Disney+ · depuis aujourd'hui",
+      "why": "Une ado transfère son esprit dans un castor robotisé pour défendre sa forêt : le nouveau Pixar, drôle et tendre, débarque sur Disney+ trois mois après sa sortie en salle.",
       "scores": {
-        "allocinePresse": 3,
-        "allocineSpect": null,
+        "allocinePresse": 3.5,
+        "allocineSpect": 3.8,
         "senscritique": null,
         "telerama": null
       }
@@ -38,14 +38,46 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "L'Odyssée",
-      "year": 2026,
-      "director": "Christopher Nolan",
-      "genre": "Épopée",
-      "where": "VOD · achat ou location",
-      "why": "Matt Damon en Ulysse dans la fresque mythologique de Nolan, désormais aussi en location : à enchaîner avec Le Mépris pour une soirée Homère.",
+      "title": "Materialists",
+      "year": 2025,
+      "director": "Celine Song",
+      "genre": "Romance",
+      "where": "Netflix",
+      "why": "Dakota Johnson en entremetteuse new-yorkaise tiraillée entre Pedro Pascal et Chris Evans : une comédie romantique lucide sur l'argent et le couple.",
       "scores": {
-        "allocinePresse": 4.1,
+        "allocinePresse": 3,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Chinatown",
+      "year": 1974,
+      "director": "Roman Polanski",
+      "genre": "Film noir",
+      "where": "Arte.tv (gratuit)",
+      "why": "Jack Nicholson en détective privé pris dans une affaire d'eau et de corruption dans le Los Angeles des années 30, face à une Faye Dunaway énigmatique : un sommet du film noir moderne.",
+      "scores": {
+        "allocinePresse": 4.5,
+        "allocineSpect": 4.1,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Slumdog Millionaire",
+      "year": 2008,
+      "director": "Danny Boyle",
+      "genre": "Drame",
+      "where": "Arte.tv (gratuit)",
+      "why": "Un jeune des bidonvilles de Mumbai répond juste à toutes les questions d'un jeu télévisé, et chaque réponse ravive un pan de sa vie : un conte énergique aux huit Oscars.",
+      "scores": {
+        "allocinePresse": 3.5,
         "allocineSpect": 4.3,
         "senscritique": null,
         "telerama": null
@@ -54,47 +86,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Flow, le chat qui n'avait plus peur de l'eau",
-      "year": 2024,
-      "director": "Gints Zilbalodis",
-      "genre": "Animation",
+      "title": "Leonora dans la lumière du matin",
+      "year": 2025,
+      "director": "Thor Klein, Lena Vurma",
+      "genre": "Biopic",
       "where": "Arte.tv (gratuit)",
-      "why": "Un chat solitaire embarque avec d'autres animaux sur un bateau pendant qu'une crue engloutit le monde : un conte sans dialogues, beau à couper le souffle, Oscar du meilleur film d'animation.",
-      "scores": {
-        "allocinePresse": 4.3,
-        "allocineSpect": 4.2,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Un amour impossible",
-      "year": 2018,
-      "director": "Catherine Corsini",
-      "genre": "Drame",
-      "where": "Arte.tv (gratuit)",
-      "why": "Virginie Efira bouleversante en mère célibataire liée sur des décennies à un homme qui refuse de l'épouser : une adaptation de Christine Angot pudique et implacable.",
-      "scores": {
-        "allocinePresse": 3.7,
-        "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Mulholland Drive",
-      "year": 2001,
-      "director": "David Lynch",
-      "genre": "Thriller, mystère",
-      "where": "Canal+",
-      "why": "Une jeune actrice et une femme amnésique s'enfoncent dans les rêves et les cauchemars d'Hollywood : le chef-d'œuvre hypnotique de Lynch, qu'on revoit toujours avec un vertige nouveau.",
+      "why": "Le parcours de Leonora Carrington, de l'Angleterre bourgeoise au Mexique en passant par les surréalistes et Max Ernst : le portrait d'une artiste libre et indomptable.",
       "scores": {
         "allocinePresse": null,
-        "allocineSpect": 4,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -102,15 +102,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Le Mépris",
-      "year": 1963,
-      "director": "Jean-Luc Godard",
+      "title": "Quit Staring at My Plate",
+      "year": 2016,
+      "director": "Hana Jušić",
       "genre": "Drame",
       "where": "Arte.tv (gratuit)",
-      "why": "Bardot, Piccoli et Fritz Lang à Capri, sur le tournage d'une adaptation de l'Odyssée : un couple se défait sous la musique de Delerue, un classique absolu à voir en couleurs éclatantes.",
+      "why": "Une jeune Croate porte à bout de bras une famille étouffante après l'attaque de son père : une pépite méconnue, âpre et sensuelle, révélée à Venise en 2016.",
       "scores": {
         "allocinePresse": null,
-        "allocineSpect": 3.4,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -118,12 +118,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Fargo",
-      "year": 2014,
-      "director": "Noah Hawley",
-      "genre": "Polar, humour noir",
-      "where": "Netflix · saison 5 depuis le 1er décembre",
-      "why": "Juno Temple en mère de famille au passé trouble traquée par Jon Hamm, shérif tyrannique du Dakota du Nord : une saison 5 parmi les meilleures, qui se regarde sans connaître les précédentes.",
+      "title": "Alice",
+      "year": 2026,
+      "director": "Tim Loane, Claire Lemaréchal",
+      "genre": "Biopic, époque",
+      "where": "HBO Max · épisodes 1 à 3 depuis aujourd'hui",
+      "why": "Bérénice Bejo incarne Alice Guy, première réalisatrice de fiction de l'histoire, de Paris aux États-Unis : six épisodes pour réhabiliter une pionnière oubliée.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -138,8 +138,8 @@
       "year": 2026,
       "director": "Dolly Alderton",
       "genre": "Romance, époque",
-      "where": "Netflix · depuis aujourd'hui",
-      "why": "Emma Corrin en Elizabeth Bennet et Jack Lowden en Darcy dans une nouvelle mini-série écrite par Dolly Alderton : le Jane Austen idéal pour les soirées d'hiver.",
+      "where": "Netflix · depuis le 3 décembre",
+      "why": "Emma Corrin en Elizabeth Bennet et Jack Lowden en Darcy, avec Olivia Colman : une nouvelle mini-série Jane Austen idéale pour les soirées d'hiver.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -150,12 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Bad Monkey",
-      "year": 2024,
-      "director": "Bill Lawrence",
-      "genre": "Comédie policière",
-      "where": "Apple TV · saison 2 depuis le 2 décembre",
-      "why": "Vince Vaughn reprend son rôle d'ex-flic bavard reconverti en inspecteur sanitaire en Floride, d'après Carl Hiaasen : du polar ensoleillé, drôle et décontracté.",
+      "title": "The Devil's Hour",
+      "year": 2022,
+      "director": "Tom Moran",
+      "genre": "Thriller fantastique",
+      "where": "Prime Video · saison 3 depuis aujourd'hui",
+      "why": "Jessica Raine, réveillée chaque nuit à 3 h 33, et Peter Capaldi en tueur aux visions troublantes : l'ultime saison d'un thriller à boucles temporelles très bien ficelé.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
