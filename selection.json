@@ -1,24 +1,8 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T05:15:07Z",
-  "intro": "Dix titres à voir chez toi ce samedi 5 décembre : L'Odyssée de Nolan en VOD, Schwarzenegger en Père Noël sur Prime Video, Fargo sur Netflix et Le Mépris gratuit sur Arte.tv.",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T05:15:55Z",
+  "intro": "Dix titres à voir chez toi ce dimanche 6 décembre : Materialists et Trinity sur Netflix, Alice sur HBO Max, et Chinatown gratuit sur Arte.tv.",
   "items": [
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "L'Odyssée",
-      "year": 2026,
-      "director": "Christopher Nolan",
-      "genre": "Épopée",
-      "where": "VOD · location ou achat depuis le 18 novembre",
-      "why": "Matt Damon en Ulysse dans une relecture grandiose d'Homère tournée en IMAX : le gros événement de l'été est désormais à louer pour un samedi soir sur grand écran de salon.",
-      "scores": {
-        "allocinePresse": 4.1,
-        "allocineSpect": 4.3,
-        "senscritique": 7.2,
-        "telerama": null
-      }
-    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -27,10 +11,26 @@
       "director": "Daniel Chong",
       "genre": "Animation",
       "where": "Disney+",
-      "why": "Une ado transfère son esprit dans un castor robotisé pour défendre sa forêt : le nouveau Pixar, drôle et tendre, idéal en famille ce week-end.",
+      "why": "Une ado se glisse dans la peau d'un castor robotisé pour sauver sa forêt : le Pixar de fin d'année, drôle et tendre, parfait pour un dimanche en famille.",
       "scores": {
         "allocinePresse": 3.5,
         "allocineSpect": 3.8,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Materialists",
+      "year": 2025,
+      "director": "Celine Song",
+      "genre": "Romance",
+      "where": "Netflix · depuis le 2 décembre",
+      "why": "Dakota Johnson en entremetteuse new-yorkaise partagée entre un millionnaire (Pedro Pascal) et son ex fauché (Chris Evans) : une comédie romantique qui parle franchement d'argent et d'amour.",
+      "scores": {
+        "allocinePresse": 3,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -43,7 +43,7 @@
       "director": "Josh Safdie",
       "genre": "Comédie dramatique",
       "where": "Canal+",
-      "why": "Timothée Chalamet en champion de ping-pong prêt à toutes les combines dans le New York des années 50 : un film survolté qui ne laisse jamais respirer.",
+      "why": "Timothée Chalamet, joueur de ping-pong prêt à tout dans le New York des années 50 : une course effrénée et électrique, à voir si vous l'avez manqué hier.",
       "scores": {
         "allocinePresse": 4.2,
         "allocineSpect": 3.8,
@@ -54,15 +54,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "L'Homme à la Hotte",
-      "year": 2026,
-      "director": "Adam Shankman",
-      "genre": "Comédie, Noël",
-      "where": "Prime Video · depuis le 2 décembre",
-      "why": "Arnold Schwarzenegger en Père Noël qui recrute un voleur (Alan Ritchson) pour récupérer sa hotte dérobée : une comédie de casse festive et sans prétention.",
+      "title": "Inception",
+      "year": 2010,
+      "director": "Christopher Nolan",
+      "genre": "Science-fiction",
+      "where": "Netflix ou HBO Max (et ce soir sur Arte à 21 h)",
+      "why": "DiCaprio en voleur de rêves dans un casse à étages qui plie Paris sur elle-même : de quoi prolonger L'Odyssée avec un autre Nolan, toujours aussi vertigineux.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
+        "allocinePresse": 4.1,
+        "allocineSpect": 4.5,
         "senscritique": null,
         "telerama": null
       }
@@ -70,14 +70,14 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Michael",
-      "year": 2026,
-      "director": "Antoine Fuqua",
-      "genre": "Biopic musical",
-      "where": "VOD · location (diffusé sur Canal+ Box Office)",
-      "why": "Jaafar Jackson ressuscite son oncle, de Jackson 5 à Thriller : la presse a boudé, le public a adoré, et les numéros musicaux valent le détour.",
+      "title": "Les Fils de l'homme",
+      "year": 2006,
+      "director": "Alfonso Cuarón",
+      "genre": "Science-fiction",
+      "where": "Canal+",
+      "why": "Dans une Angleterre où plus aucun enfant ne naît, Clive Owen escorte une jeune femme enceinte : une dystopie haletante aux plans-séquences restés célèbres.",
       "scores": {
-        "allocinePresse": 2.4,
+        "allocinePresse": 3.8,
         "allocineSpect": 4,
         "senscritique": null,
         "telerama": null
@@ -86,15 +86,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Un amour impossible",
-      "year": 2018,
-      "director": "Catherine Corsini",
+      "title": "Slumdog Millionaire",
+      "year": 2008,
+      "director": "Danny Boyle",
       "genre": "Drame",
       "where": "Arte.tv (gratuit)",
-      "why": "Virginie Efira bouleversante dans l'adaptation de Christine Angot : des décennies d'un amour à sens unique et d'une relation mère-fille bousculée.",
+      "why": "Un gamin des bidonvilles de Mumbai répond à toutes les questions d'un jeu télévisé grâce à sa vie cabossée : un conte énergique, couronné de huit Oscars.",
       "scores": {
-        "allocinePresse": 3.7,
-        "allocineSpect": 3.8,
+        "allocinePresse": 3.5,
+        "allocineSpect": 4.3,
         "senscritique": null,
         "telerama": null
       }
@@ -102,15 +102,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Le Mépris",
-      "year": 1963,
-      "director": "Jean-Luc Godard",
-      "genre": "Drame",
+      "title": "Chinatown",
+      "year": 1974,
+      "director": "Roman Polanski",
+      "genre": "Film noir",
       "where": "Arte.tv (gratuit)",
-      "why": "Brigitte Bardot, Michel Piccoli et Fritz Lang sous le soleil de Capri, sur la musique de Georges Delerue : le classique de Godard sur le cinéma et le désamour.",
+      "why": "Jack Nicholson en détective privé pris dans une affaire d'eau et de corruption dans le Los Angeles des années 30 : un sommet du film noir, au dénouement inoubliable.",
       "scores": {
         "allocinePresse": null,
-        "allocineSpect": 3.4,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -118,12 +118,28 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Orgueil et préjugés",
+      "title": "Trinity",
       "year": 2026,
-      "director": "Dolly Alderton",
-      "genre": "Romance, époque",
-      "where": "Netflix · depuis le 3 décembre",
-      "why": "Emma Corrin en Elizabeth Bennet et Jack Lowden en Darcy, avec Olivia Colman : une nouvelle mini-série Jane Austen idéale pour les soirées d'hiver.",
+      "director": "Jed Mercurio",
+      "genre": "Thriller",
+      "where": "Netflix · depuis le 1er décembre",
+      "why": "Le créateur de Bodyguard retrouve Richard Madden face à Gugu Mbatha-Raw, officière de marine qui soupçonne le ministre de la Défense : un thriller politique à dévorer d'une traite.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": 3.3,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "Alice",
+      "year": 2026,
+      "director": "Tim Loane et Claire Lemaréchal",
+      "genre": "Biopic, époque",
+      "where": "HBO Max · depuis le 4 décembre",
+      "why": "Bérénice Bejo incarne Alice Guy, pionnière oubliée du cinéma, de Gaumont à Hollywood : six épisodes soignés sur une femme qui a tout inventé avant tout le monde.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -134,28 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Fargo",
-      "year": 2014,
-      "director": "Noah Hawley",
-      "genre": "Polar noir",
-      "where": "Netflix · saison 5 depuis le 1er décembre",
-      "why": "Juno Temple en mère de famille au passé trouble, traquée par un shérif inquiétant joué par Jon Hamm : une saison 5 tendue et pleine d'humour noir, qui se regarde indépendamment.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Bad Monkey",
-      "year": 2024,
-      "director": "Bill Lawrence",
-      "genre": "Comédie policière",
-      "where": "Apple TV · saison 2 depuis le 2 décembre",
-      "why": "Vince Vaughn revient en flic déchu des Keys de Floride pour une nouvelle enquête : une série solaire et loufoque d'après Carl Hiaasen.",
+      "title": "The Devil's Hour",
+      "year": 2022,
+      "director": "Tom Moran",
+      "genre": "Thriller fantastique",
+      "where": "Prime Video · saison 3 (finale) depuis le 4 décembre",
+      "why": "Jessica Raine et Peter Capaldi bouclent ce thriller hanté par des déjà-vu et réveils à 3 h 33 : un dernier chapitre mis en ligne d'un coup.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
