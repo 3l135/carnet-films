@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T05:15:55Z",
-  "intro": "Dix titres à voir chez toi ce dimanche 6 décembre : Materialists et Trinity sur Netflix, Alice sur HBO Max, et Chinatown gratuit sur Arte.tv.",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T05:15:18Z",
+  "intro": "Dix titres à voir chez toi ce lundi 7 décembre, avec un petit hommage à Michael Caine : Interstellar, Hannah et ses sœurs et Harry Palmer gratuit sur Arte.tv.",
   "items": [
     {
       "type": "movie",
@@ -11,7 +11,7 @@
       "director": "Daniel Chong",
       "genre": "Animation",
       "where": "Disney+",
-      "why": "Une ado se glisse dans la peau d'un castor robotisé pour sauver sa forêt : le Pixar de fin d'année, drôle et tendre, parfait pour un dimanche en famille.",
+      "why": "Une ado se glisse dans la peau d'un castor robotisé pour défendre sa forêt : le Pixar de fin d'année, drôle et tendre, à partager en famille.",
       "scores": {
         "allocinePresse": 3.5,
         "allocineSpect": 3.8,
@@ -27,7 +27,7 @@
       "director": "Celine Song",
       "genre": "Romance",
       "where": "Netflix · depuis le 2 décembre",
-      "why": "Dakota Johnson en entremetteuse new-yorkaise partagée entre un millionnaire (Pedro Pascal) et son ex fauché (Chris Evans) : une comédie romantique qui parle franchement d'argent et d'amour.",
+      "why": "Dakota Johnson, entremetteuse new-yorkaise hésitant entre un millionnaire (Pedro Pascal) et son ex fauché (Chris Evans) : une comédie romantique lucide sur l'argent et le couple.",
       "scores": {
         "allocinePresse": 3,
         "allocineSpect": null,
@@ -38,46 +38,14 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Marty Supreme",
-      "year": 2025,
-      "director": "Josh Safdie",
-      "genre": "Comédie dramatique",
-      "where": "Canal+",
-      "why": "Timothée Chalamet, joueur de ping-pong prêt à tout dans le New York des années 50 : une course effrénée et électrique, à voir si vous l'avez manqué hier.",
-      "scores": {
-        "allocinePresse": 4.2,
-        "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Inception",
-      "year": 2010,
-      "director": "Christopher Nolan",
-      "genre": "Science-fiction",
-      "where": "Netflix ou HBO Max (et ce soir sur Arte à 21 h)",
-      "why": "DiCaprio en voleur de rêves dans un casse à étages qui plie Paris sur elle-même : de quoi prolonger L'Odyssée avec un autre Nolan, toujours aussi vertigineux.",
-      "scores": {
-        "allocinePresse": 4.1,
-        "allocineSpect": 4.5,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Les Fils de l'homme",
-      "year": 2006,
+      "title": "Gravity",
+      "year": 2013,
       "director": "Alfonso Cuarón",
       "genre": "Science-fiction",
-      "where": "Canal+",
-      "why": "Dans une Angleterre où plus aucun enfant ne naît, Clive Owen escorte une jeune femme enceinte : une dystopie haletante aux plans-séquences restés célèbres.",
+      "where": "Netflix · depuis le 1er décembre",
+      "why": "Sandra Bullock dérive seule en orbite après la destruction de sa navette : 90 minutes d'apnée spectaculaire, qui tiennent encore très bien sur un grand écran de salon.",
       "scores": {
-        "allocinePresse": 3.8,
+        "allocinePresse": 4.6,
         "allocineSpect": 4,
         "senscritique": null,
         "telerama": null
@@ -86,15 +54,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Slumdog Millionaire",
-      "year": 2008,
-      "director": "Danny Boyle",
-      "genre": "Drame",
-      "where": "Arte.tv (gratuit)",
-      "why": "Un gamin des bidonvilles de Mumbai répond à toutes les questions d'un jeu télévisé grâce à sa vie cabossée : un conte énergique, couronné de huit Oscars.",
+      "title": "Interstellar",
+      "year": 2014,
+      "director": "Christopher Nolan",
+      "genre": "Science-fiction",
+      "where": "HBO Max ou Netflix",
+      "why": "Un voyage à travers un trou de ver pour sauver l'humanité, et l'un des derniers grands rôles de Michael Caine, disparu la semaine dernière : émotion garantie.",
       "scores": {
-        "allocinePresse": 3.5,
-        "allocineSpect": 4.3,
+        "allocinePresse": 3.8,
+        "allocineSpect": 4.5,
         "senscritique": null,
         "telerama": null
       }
@@ -102,12 +70,60 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Chinatown",
-      "year": 1974,
-      "director": "Roman Polanski",
-      "genre": "Film noir",
-      "where": "Arte.tv (gratuit)",
-      "why": "Jack Nicholson en détective privé pris dans une affaire d'eau et de corruption dans le Los Angeles des années 30 : un sommet du film noir, au dénouement inoubliable.",
+      "title": "Un cerveau d'un milliard de dollars",
+      "year": 1967,
+      "director": "Ken Russell",
+      "genre": "Espionnage",
+      "where": "Arte.tv (gratuit) · jusqu'au 21 décembre",
+      "why": "Michael Caine reprend son espion à lunettes Harry Palmer dans une aventure glacée jusqu'en Finlande, filmée par un Ken Russell déjà baroque : une curiosité en hommage à l'acteur.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": 2.7,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Hannah et ses sœurs",
+      "year": 1986,
+      "director": "Woody Allen",
+      "genre": "Comédie dramatique",
+      "where": "Prime Video",
+      "why": "Trois sœurs new-yorkaises, leurs amours et leurs névroses entre deux Thanksgiving : le rôle qui a valu à Michael Caine son premier Oscar.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": 3.7,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "L'Homme qui voulut être roi",
+      "year": 1975,
+      "director": "John Huston",
+      "genre": "Aventure",
+      "where": "VOD · location",
+      "why": "Deux aventuriers britanniques, Sean Connery et Michael Caine, partent se faire couronner dans un royaume reculé de l'Afghanistan : un grand film d'aventure, drôle et cruel.",
+      "scores": {
+        "allocinePresse": 5,
+        "allocineSpect": 4,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "Orgueil et préjugés",
+      "year": 2026,
+      "director": "Dolly Alderton",
+      "genre": "Romance, époque",
+      "where": "Netflix · depuis le 3 décembre",
+      "why": "Emma Corrin en Elizabeth Bennet face au Darcy de Jack Lowden, avec Olivia Colman en mère envahissante : une relecture vive et piquante du roman de Jane Austen.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -118,28 +134,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Trinity",
-      "year": 2026,
-      "director": "Jed Mercurio",
-      "genre": "Thriller",
-      "where": "Netflix · depuis le 1er décembre",
-      "why": "Le créateur de Bodyguard retrouve Richard Madden face à Gugu Mbatha-Raw, officière de marine qui soupçonne le ministre de la Défense : un thriller politique à dévorer d'une traite.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": 3.3,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Alice",
-      "year": 2026,
-      "director": "Tim Loane et Claire Lemaréchal",
-      "genre": "Biopic, époque",
-      "where": "HBO Max · depuis le 4 décembre",
-      "why": "Bérénice Bejo incarne Alice Guy, pionnière oubliée du cinéma, de Gaumont à Hollywood : six épisodes soignés sur une femme qui a tout inventé avant tout le monde.",
+      "title": "Bad Monkey",
+      "year": 2024,
+      "director": "Bill Lawrence",
+      "genre": "Polar, comédie",
+      "where": "Apple TV · saison 2 depuis le 2 décembre (un épisode le mercredi)",
+      "why": "Vince Vaughn retrouve son inspecteur sanitaire bavard dans les Keys de Floride, cette fois face à John Malkovich : un polar ensoleillé et très drôle.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -150,12 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "The Devil's Hour",
-      "year": 2022,
-      "director": "Tom Moran",
-      "genre": "Thriller fantastique",
-      "where": "Prime Video · saison 3 (finale) depuis le 4 décembre",
-      "why": "Jessica Raine et Peter Capaldi bouclent ce thriller hanté par des déjà-vu et réveils à 3 h 33 : un dernier chapitre mis en ligne d'un coup.",
+      "title": "Fargo",
+      "year": 2014,
+      "director": "Noah Hawley",
+      "genre": "Polar",
+      "where": "Netflix · saison 5 depuis le 1er décembre",
+      "why": "Juno Temple en mère de famille au passé trouble et Jon Hamm en shérif inquiétant : une saison enneigée, noire et pleine d'humour, qui se regarde sans connaître les précédentes.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
