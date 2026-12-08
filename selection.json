@@ -1,8 +1,40 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T05:15:18Z",
-  "intro": "Dix titres à voir chez toi ce lundi 7 décembre, avec un petit hommage à Michael Caine : Interstellar, Hannah et ses sœurs et Harry Palmer gratuit sur Arte.tv.",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:16:10Z",
+  "intro": "Dix titres à voir chez toi ce mardi 8 décembre : L'Odyssée de Nolan en location, le choc horrifique Obsession sur Canal+, Chinatown gratuit sur Arte.tv et le retour d'Only Murders, direction Londres.",
   "items": [
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "L'Odyssée",
+      "year": 2026,
+      "director": "Christopher Nolan",
+      "genre": "Épopée, fantastique",
+      "where": "VOD · location depuis le 2 décembre",
+      "why": "Matt Damon en Ulysse, entre Cyclope, sirènes et tempêtes : la grande épopée de l'été arrive en location, à voir sur le plus grand écran possible.",
+      "scores": {
+        "allocinePresse": 4.1,
+        "allocineSpect": 4.3,
+        "senscritique": 7.2,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Obsession",
+      "year": 2026,
+      "director": "Curry Barker",
+      "genre": "Horreur",
+      "where": "Canal+",
+      "why": "Un jeune homme fait un vœu pour séduire son amie d'enfance, et l'amour vire au cauchemar : un premier film d'épouvante fauché devenu phénomène mondial, aussi malin que glaçant.",
+      "scores": {
+        "allocinePresse": 3.9,
+        "allocineSpect": 3.9,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -27,7 +59,7 @@
       "director": "Celine Song",
       "genre": "Romance",
       "where": "Netflix · depuis le 2 décembre",
-      "why": "Dakota Johnson, entremetteuse new-yorkaise hésitant entre un millionnaire (Pedro Pascal) et son ex fauché (Chris Evans) : une comédie romantique lucide sur l'argent et le couple.",
+      "why": "Dakota Johnson, entremetteuse new-yorkaise partagée entre un millionnaire (Pedro Pascal) et son ex fauché (Chris Evans) : une comédie romantique lucide sur l'argent et le couple.",
       "scores": {
         "allocinePresse": 3,
         "allocineSpect": null,
@@ -38,47 +70,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Gravity",
-      "year": 2013,
-      "director": "Alfonso Cuarón",
-      "genre": "Science-fiction",
+      "title": "Albatros",
+      "year": 2021,
+      "director": "Xavier Beauvois",
+      "genre": "Drame",
       "where": "Netflix · depuis le 1er décembre",
-      "why": "Sandra Bullock dérive seule en orbite après la destruction de sa navette : 90 minutes d'apnée spectaculaire, qui tiennent encore très bien sur un grand écran de salon.",
-      "scores": {
-        "allocinePresse": 4.6,
-        "allocineSpect": 4,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Interstellar",
-      "year": 2014,
-      "director": "Christopher Nolan",
-      "genre": "Science-fiction",
-      "where": "HBO Max ou Netflix",
-      "why": "Un voyage à travers un trou de ver pour sauver l'humanité, et l'un des derniers grands rôles de Michael Caine, disparu la semaine dernière : émotion garantie.",
-      "scores": {
-        "allocinePresse": 3.8,
-        "allocineSpect": 4.5,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Un cerveau d'un milliard de dollars",
-      "year": 1967,
-      "director": "Ken Russell",
-      "genre": "Espionnage",
-      "where": "Arte.tv (gratuit) · jusqu'au 21 décembre",
-      "why": "Michael Caine reprend son espion à lunettes Harry Palmer dans une aventure glacée jusqu'en Finlande, filmée par un Ken Russell déjà baroque : une curiosité en hommage à l'acteur.",
+      "why": "Un gendarme d'un village normand voit sa vie basculer après une intervention qui tourne mal : un drame intime et pudique porté par Jérémie Renier, une pépite passée inaperçue.",
       "scores": {
         "allocinePresse": null,
-        "allocineSpect": 2.7,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -86,31 +86,47 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Hannah et ses sœurs",
-      "year": 1986,
-      "director": "Woody Allen",
-      "genre": "Comédie dramatique",
+      "title": "Chinatown",
+      "year": 1974,
+      "director": "Roman Polanski",
+      "genre": "Film noir",
+      "where": "Arte.tv (gratuit)",
+      "why": "Jack Nicholson en détective privé pris dans une sombre affaire d'eau et de corruption à Los Angeles : un sommet du film noir des années 70, avec Faye Dunaway.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "La Nuit du chasseur",
+      "year": 1955,
+      "director": "Charles Laughton",
+      "genre": "Thriller, conte",
       "where": "Prime Video",
-      "why": "Trois sœurs new-yorkaises, leurs amours et leurs névroses entre deux Thanksgiving : le rôle qui a valu à Michael Caine son premier Oscar.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": 3.7,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "L'Homme qui voulut être roi",
-      "year": 1975,
-      "director": "John Huston",
-      "genre": "Aventure",
-      "where": "VOD · location",
-      "why": "Deux aventuriers britanniques, Sean Connery et Michael Caine, partent se faire couronner dans un royaume reculé de l'Afghanistan : un grand film d'aventure, drôle et cruel.",
+      "why": "Robert Mitchum, faux pasteur aux mains tatouées, traque deux enfants le long d'une rivière : l'unique film de Charles Laughton, un conte noir d'une beauté hypnotique.",
       "scores": {
         "allocinePresse": 5,
-        "allocineSpect": 4,
+        "allocineSpect": 4.3,
+        "senscritique": 8.1,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "Only Murders in the Building",
+      "year": 2021,
+      "director": "Steve Martin et John Hoffman",
+      "genre": "Comédie, enquête",
+      "where": "Disney+ · saison 6 « Only Murders in London » depuis le 8 décembre",
+      "why": "Steve Martin, Martin Short et Selena Gomez quittent New York pour une nouvelle enquête de podcast à Londres : le trio comique le plus attachant de la télé change d'air.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -118,44 +134,28 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Orgueil et préjugés",
+      "title": "Dexter : Resurrection",
+      "year": 2025,
+      "director": "Clyde Phillips",
+      "genre": "Thriller",
+      "where": "Canal+ · saison 2 depuis le 7 décembre (deux épisodes le lundi)",
+      "why": "Michael C. Hall retrouve son tueur en série justicier, face à de nouveaux prédateurs new-yorkais : le retour sombre et ironique d'un personnage culte.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "Alice",
       "year": 2026,
-      "director": "Dolly Alderton",
-      "genre": "Romance, époque",
-      "where": "Netflix · depuis le 3 décembre",
-      "why": "Emma Corrin en Elizabeth Bennet face au Darcy de Jack Lowden, avec Olivia Colman en mère envahissante : une relecture vive et piquante du roman de Jane Austen.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Bad Monkey",
-      "year": 2024,
-      "director": "Bill Lawrence",
-      "genre": "Polar, comédie",
-      "where": "Apple TV · saison 2 depuis le 2 décembre (un épisode le mercredi)",
-      "why": "Vince Vaughn retrouve son inspecteur sanitaire bavard dans les Keys de Floride, cette fois face à John Malkovich : un polar ensoleillé et très drôle.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Fargo",
-      "year": 2014,
-      "director": "Noah Hawley",
-      "genre": "Polar",
-      "where": "Netflix · saison 5 depuis le 1er décembre",
-      "why": "Juno Temple en mère de famille au passé trouble et Jon Hamm en shérif inquiétant : une saison enneigée, noire et pleine d'humour, qui se regarde sans connaître les précédentes.",
+      "director": "Tim Loane et Claire Lemaréchal",
+      "genre": "Historique",
+      "where": "HBO Max · épisodes 1 à 3 depuis le 4 décembre, suite le 11",
+      "why": "Bérénice Bejo incarne Alice Guy, première femme réalisatrice de l'histoire, effacée des manuels : une mini-série en six épisodes qui rend justice à une pionnière du cinéma.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
