@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T05:16:10Z",
-  "intro": "Dix titres à voir chez toi ce mardi 8 décembre : L'Odyssée de Nolan en location, le choc horrifique Obsession sur Canal+, Chinatown gratuit sur Arte.tv et le retour d'Only Murders, direction Londres.",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:15:02Z",
+  "intro": "Dix titres à voir chez toi ce mercredi 9 décembre : Superman débarque sur HBO Max, Le Mépris et Slumdog Millionaire gratuits sur Arte.tv, et la mini-série polonaise La Révolte sur Netflix.",
   "items": [
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "L'Odyssée",
-      "year": 2026,
-      "director": "Christopher Nolan",
-      "genre": "Épopée, fantastique",
-      "where": "VOD · location depuis le 2 décembre",
-      "why": "Matt Damon en Ulysse, entre Cyclope, sirènes et tempêtes : la grande épopée de l'été arrive en location, à voir sur le plus grand écran possible.",
+      "title": "Superman",
+      "year": 2025,
+      "director": "James Gunn",
+      "genre": "Super-héros",
+      "where": "HBO Max · depuis le 9 décembre",
+      "why": "David Corenswet reprend la cape dans un film lumineux et plein d'humour, qui relance l'univers DC avec un héros sincère plutôt que torturé.",
       "scores": {
-        "allocinePresse": 4.1,
-        "allocineSpect": 4.3,
-        "senscritique": 7.2,
+        "allocinePresse": 3.2,
+        "allocineSpect": 3,
+        "senscritique": null,
         "telerama": null
       }
     },
@@ -27,7 +27,7 @@
       "director": "Curry Barker",
       "genre": "Horreur",
       "where": "Canal+",
-      "why": "Un jeune homme fait un vœu pour séduire son amie d'enfance, et l'amour vire au cauchemar : un premier film d'épouvante fauché devenu phénomène mondial, aussi malin que glaçant.",
+      "why": "Un vœu pour séduire son amie d'enfance tourne au cauchemar : le petit film d'épouvante devenu phénomène, malin et glaçant.",
       "scores": {
         "allocinePresse": 3.9,
         "allocineSpect": 3.9,
@@ -38,95 +38,79 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Jumpers",
+      "title": "L'Odyssée",
       "year": 2026,
-      "director": "Daniel Chong",
-      "genre": "Animation",
-      "where": "Disney+",
-      "why": "Une ado se glisse dans la peau d'un castor robotisé pour défendre sa forêt : le Pixar de fin d'année, drôle et tendre, à partager en famille.",
+      "director": "Christopher Nolan",
+      "genre": "Épopée, fantastique",
+      "where": "VOD · location depuis le 2 décembre",
+      "why": "Matt Damon en Ulysse face au Cyclope et aux sirènes : la grande épopée de Nolan, à louer et à voir sur le plus grand écran de la maison.",
+      "scores": {
+        "allocinePresse": 4.1,
+        "allocineSpect": 4.3,
+        "senscritique": 7.2,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Nobody",
+      "year": 2021,
+      "director": "Ilya Naishuller",
+      "genre": "Action",
+      "where": "Netflix · depuis le 5 décembre",
+      "why": "Bob Odenkirk, père de famille effacé, révèle un passé de tueur après un cambriolage : une série B d'action sèche, drôle et redoutablement efficace.",
+      "scores": {
+        "allocinePresse": 2.8,
+        "allocineSpect": 3.7,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Dikkenek",
+      "year": 2006,
+      "director": "Olivier Van Hoofstadt",
+      "genre": "Comédie",
+      "where": "Netflix · depuis le 1er décembre",
+      "why": "Flop en salle devenu culte, cette comédie belge déjantée enchaîne les répliques absurdes autour d'un hâbleur insupportable : une pépite à redécouvrir entre amis.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": 3.4,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Slumdog Millionaire",
+      "year": 2008,
+      "director": "Danny Boyle",
+      "genre": "Drame",
+      "where": "Arte.tv (gratuit)",
+      "why": "Un gamin des bidonvilles de Mumbai répond à chaque question d'un jeu télévisé grâce à sa vie cabossée : un mélodrame trépidant, huit fois oscarisé.",
       "scores": {
         "allocinePresse": 3.5,
-        "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Materialists",
-      "year": 2025,
-      "director": "Celine Song",
-      "genre": "Romance",
-      "where": "Netflix · depuis le 2 décembre",
-      "why": "Dakota Johnson, entremetteuse new-yorkaise partagée entre un millionnaire (Pedro Pascal) et son ex fauché (Chris Evans) : une comédie romantique lucide sur l'argent et le couple.",
-      "scores": {
-        "allocinePresse": 3,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Albatros",
-      "year": 2021,
-      "director": "Xavier Beauvois",
-      "genre": "Drame",
-      "where": "Netflix · depuis le 1er décembre",
-      "why": "Un gendarme d'un village normand voit sa vie basculer après une intervention qui tourne mal : un drame intime et pudique porté par Jérémie Renier, une pépite passée inaperçue.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Chinatown",
-      "year": 1974,
-      "director": "Roman Polanski",
-      "genre": "Film noir",
-      "where": "Arte.tv (gratuit)",
-      "why": "Jack Nicholson en détective privé pris dans une sombre affaire d'eau et de corruption à Los Angeles : un sommet du film noir des années 70, avec Faye Dunaway.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "La Nuit du chasseur",
-      "year": 1955,
-      "director": "Charles Laughton",
-      "genre": "Thriller, conte",
-      "where": "Prime Video",
-      "why": "Robert Mitchum, faux pasteur aux mains tatouées, traque deux enfants le long d'une rivière : l'unique film de Charles Laughton, un conte noir d'une beauté hypnotique.",
-      "scores": {
-        "allocinePresse": 5,
         "allocineSpect": 4.3,
-        "senscritique": 8.1,
+        "senscritique": null,
         "telerama": null
       }
     },
     {
-      "type": "tv",
+      "type": "movie",
       "tmdbId": null,
-      "title": "Only Murders in the Building",
-      "year": 2021,
-      "director": "Steve Martin et John Hoffman",
-      "genre": "Comédie, enquête",
-      "where": "Disney+ · saison 6 « Only Murders in London » depuis le 8 décembre",
-      "why": "Steve Martin, Martin Short et Selena Gomez quittent New York pour une nouvelle enquête de podcast à Londres : le trio comique le plus attachant de la télé change d'air.",
+      "title": "Le Mépris",
+      "year": 1963,
+      "director": "Jean-Luc Godard",
+      "genre": "Drame",
+      "where": "Arte.tv (gratuit)",
+      "why": "Brigitte Bardot et Michel Piccoli, un couple qui se défait sur le tournage d'une Odyssée à Capri : le classique de Godard, parfait en écho au film de Nolan.",
       "scores": {
         "allocinePresse": null,
-        "allocineSpect": null,
+        "allocineSpect": 3.4,
         "senscritique": null,
         "telerama": null
       }
@@ -134,28 +118,44 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Dexter : Resurrection",
-      "year": 2025,
-      "director": "Clyde Phillips",
-      "genre": "Thriller",
-      "where": "Canal+ · saison 2 depuis le 7 décembre (deux épisodes le lundi)",
-      "why": "Michael C. Hall retrouve son tueur en série justicier, face à de nouveaux prédateurs new-yorkais : le retour sombre et ironique d'un personnage culte.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Alice",
+      "title": "La Révolte",
       "year": 2026,
-      "director": "Tim Loane et Claire Lemaréchal",
-      "genre": "Historique",
-      "where": "HBO Max · épisodes 1 à 3 depuis le 4 décembre, suite le 11",
-      "why": "Bérénice Bejo incarne Alice Guy, première femme réalisatrice de l'histoire, effacée des manuels : une mini-série en six épisodes qui rend justice à une pionnière du cinéma.",
+      "director": "Mateusz Rakowicz et Marek Lechki",
+      "genre": "Drame carcéral",
+      "where": "Netflix · depuis le 9 décembre (6 épisodes)",
+      "why": "En 1989, l'espoir d'amnistie déçu fait exploser une prison polonaise : une mini-série tendue inspirée de mutineries réelles, en pleine chute du communisme.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "Maxton Hall",
+      "year": 2024,
+      "director": "d'après les romans de Mona Kasten",
+      "genre": "Romance",
+      "where": "Prime Video · saison 3 (finale) depuis le 9 décembre",
+      "why": "Ruby et James, la boursière et l'héritier d'un lycée huppé, jouent leur dernière saison : la romance allemande qui a conquis Prime Video tire sa révérence.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "Validé",
+      "year": 2020,
+      "director": "Franck Gastambide",
+      "genre": "Drame, musique",
+      "where": "Netflix · saison 3 ajoutée cette semaine (aussi sur Canal+)",
+      "why": "La série de Franck Gastambide sur le rap game français arrive sur Netflix avec sa troisième saison, plus sombre, faite d'ego, de trahisons et de vengeance.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
