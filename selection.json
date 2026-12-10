@@ -1,8 +1,72 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T05:15:02Z",
-  "intro": "Dix titres à voir chez toi ce mercredi 9 décembre : Superman débarque sur HBO Max, Le Mépris et Slumdog Millionaire gratuits sur Arte.tv, et la mini-série polonaise La Révolte sur Netflix.",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:15:31Z",
+  "intro": "Dix titres à voir chez toi ce jeudi 10 décembre : le Pixar Jumpers sur Disney+, Materialists et Orgueil et Préjugés sur Netflix, et une pépite d'espionnage avec Michael Caine gratuite sur Arte.tv.",
   "items": [
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Materialists",
+      "year": 2025,
+      "director": "Celine Song",
+      "genre": "Comédie romantique",
+      "where": "Netflix · depuis le 2 décembre",
+      "why": "Dakota Johnson en entremetteuse new-yorkaise tiraillée entre un riche parti et son ex fauché : une comédie romantique qui parle franchement d'argent et d'amour.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Jumpers",
+      "year": 2026,
+      "director": "Daniel Chong",
+      "genre": "Animation",
+      "where": "Disney+ · depuis le 4 décembre",
+      "why": "Le dernier Pixar, où une ado transfère sa conscience dans un castor robot pour sauver la forêt : drôle, inventif et écolo, idéal en famille.",
+      "scores": {
+        "allocinePresse": 3.5,
+        "allocineSpect": 3.8,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Downton Abbey III : Le Grand Final",
+      "year": 2025,
+      "director": "Simon Curtis",
+      "genre": "Drame d'époque",
+      "where": "Netflix · ajouté cette semaine",
+      "why": "Les Crawley font leurs adieux dans les années 1930 : un dernier tour de château élégant et émouvant pour les fidèles de la saga.",
+      "scores": {
+        "allocinePresse": 3.1,
+        "allocineSpect": 3.7,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "L'Odyssée",
+      "year": 2026,
+      "director": "Christopher Nolan",
+      "genre": "Épopée, fantastique",
+      "where": "VOD · location depuis le 2 décembre",
+      "why": "Matt Damon en Ulysse face au Cyclope et aux sirènes : la grande épopée de Nolan, à voir sur le plus grand écran de la maison.",
+      "scores": {
+        "allocinePresse": 4.1,
+        "allocineSpect": 4.3,
+        "senscritique": 7.2,
+        "telerama": null
+      }
+    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -11,7 +75,7 @@
       "director": "James Gunn",
       "genre": "Super-héros",
       "where": "HBO Max · depuis le 9 décembre",
-      "why": "David Corenswet reprend la cape dans un film lumineux et plein d'humour, qui relance l'univers DC avec un héros sincère plutôt que torturé.",
+      "why": "David Corenswet reprend la cape dans un film lumineux et plein d'humour, qui relance DC avec un héros sincère plutôt que torturé.",
       "scores": {
         "allocinePresse": 3.2,
         "allocineSpect": 3,
@@ -38,47 +102,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "L'Odyssée",
-      "year": 2026,
-      "director": "Christopher Nolan",
-      "genre": "Épopée, fantastique",
-      "where": "VOD · location depuis le 2 décembre",
-      "why": "Matt Damon en Ulysse face au Cyclope et aux sirènes : la grande épopée de Nolan, à louer et à voir sur le plus grand écran de la maison.",
-      "scores": {
-        "allocinePresse": 4.1,
-        "allocineSpect": 4.3,
-        "senscritique": 7.2,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Nobody",
-      "year": 2021,
-      "director": "Ilya Naishuller",
-      "genre": "Action",
-      "where": "Netflix · depuis le 5 décembre",
-      "why": "Bob Odenkirk, père de famille effacé, révèle un passé de tueur après un cambriolage : une série B d'action sèche, drôle et redoutablement efficace.",
-      "scores": {
-        "allocinePresse": 2.8,
-        "allocineSpect": 3.7,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Dikkenek",
+      "title": "Les Fils de l'homme",
       "year": 2006,
-      "director": "Olivier Van Hoofstadt",
-      "genre": "Comédie",
-      "where": "Netflix · depuis le 1er décembre",
-      "why": "Flop en salle devenu culte, cette comédie belge déjantée enchaîne les répliques absurdes autour d'un hâbleur insupportable : une pépite à redécouvrir entre amis.",
+      "director": "Alfonso Cuarón",
+      "genre": "Science-fiction",
+      "where": "Canal+",
+      "why": "Dans un monde devenu stérile, Clive Owen escorte la première femme enceinte depuis dix-huit ans : un classique d'anticipation aux plans-séquences sidérants.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": 3.4,
+        "allocinePresse": 3.8,
+        "allocineSpect": 4,
         "senscritique": null,
         "telerama": null
       }
@@ -86,31 +118,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Slumdog Millionaire",
-      "year": 2008,
-      "director": "Danny Boyle",
-      "genre": "Drame",
-      "where": "Arte.tv (gratuit)",
-      "why": "Un gamin des bidonvilles de Mumbai répond à chaque question d'un jeu télévisé grâce à sa vie cabossée : un mélodrame trépidant, huit fois oscarisé.",
-      "scores": {
-        "allocinePresse": 3.5,
-        "allocineSpect": 4.3,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Le Mépris",
-      "year": 1963,
-      "director": "Jean-Luc Godard",
-      "genre": "Drame",
-      "where": "Arte.tv (gratuit)",
-      "why": "Brigitte Bardot et Michel Piccoli, un couple qui se défait sur le tournage d'une Odyssée à Capri : le classique de Godard, parfait en écho au film de Nolan.",
+      "title": "Un cerveau d'un milliard de dollars",
+      "year": 1967,
+      "director": "Ken Russell",
+      "genre": "Espionnage",
+      "where": "Arte.tv (gratuit) · jusqu'au 21 décembre",
+      "why": "Michael Caine retrouve l'agent Harry Palmer entre Helsinki et la Lettonie glacée : une pépite d'espionnage pop et ironique signée Ken Russell.",
       "scores": {
         "allocinePresse": null,
-        "allocineSpect": 3.4,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -118,15 +134,15 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "La Révolte",
+      "title": "Orgueil et Préjugés",
       "year": 2026,
-      "director": "Mateusz Rakowicz et Marek Lechki",
-      "genre": "Drame carcéral",
-      "where": "Netflix · depuis le 9 décembre (6 épisodes)",
-      "why": "En 1989, l'espoir d'amnistie déçu fait exploser une prison polonaise : une mini-série tendue inspirée de mutineries réelles, en pleine chute du communisme.",
+      "director": "Dolly Alderton",
+      "genre": "Romance d'époque",
+      "where": "Netflix · depuis le 3 décembre (mini-série)",
+      "why": "Emma Corrin et Jack Lowden en Lizzie et Darcy, Olivia Colman en Mrs Bennet : une relecture enjouée de Jane Austen qui divise mais se dévore en une soirée.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
+        "allocinePresse": 3.8,
+        "allocineSpect": 2.7,
         "senscritique": null,
         "telerama": null
       }
@@ -134,28 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Maxton Hall",
-      "year": 2024,
-      "director": "d'après les romans de Mona Kasten",
-      "genre": "Romance",
-      "where": "Prime Video · saison 3 (finale) depuis le 9 décembre",
-      "why": "Ruby et James, la boursière et l'héritier d'un lycée huppé, jouent leur dernière saison : la romance allemande qui a conquis Prime Video tire sa révérence.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Validé",
-      "year": 2020,
-      "director": "Franck Gastambide",
-      "genre": "Drame, musique",
-      "where": "Netflix · saison 3 ajoutée cette semaine (aussi sur Canal+)",
-      "why": "La série de Franck Gastambide sur le rap game français arrive sur Netflix avec sa troisième saison, plus sombre, faite d'ego, de trahisons et de vengeance.",
+      "title": "Alice",
+      "year": 2026,
+      "director": "Tim Loane et Claire Lemaréchal",
+      "genre": "Biopic, drame",
+      "where": "HBO Max · depuis le 4 décembre (6 épisodes)",
+      "why": "Bérénice Bejo incarne Alice Guy, première cinéaste de l'histoire chez Gaumont : une reconstitution soignée qui rend justice à une pionnière oubliée.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
