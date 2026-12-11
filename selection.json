@@ -1,17 +1,49 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T05:15:31Z",
-  "intro": "Dix titres à voir chez toi ce jeudi 10 décembre : le Pixar Jumpers sur Disney+, Materialists et Orgueil et Préjugés sur Netflix, et une pépite d'espionnage avec Michael Caine gratuite sur Arte.tv.",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:15:37Z",
+  "intro": "Dix titres à voir chez toi ce vendredi 11 décembre : The Brutalist sur HBO Max dès demain, Le Testament d'Ann Lee sur Disney+, le thriller espagnol Au nom d'un autre sur Netflix et Only Murders qui s'installe à Londres.",
   "items": [
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Materialists",
+      "title": "The Brutalist",
+      "year": 2024,
+      "director": "Brady Corbet",
+      "genre": "Drame",
+      "where": "HBO Max · dès le 12 décembre",
+      "why": "Adrien Brody en architecte hongrois rescapé de la Shoah qui tente de bâtir son rêve américain : une fresque monumentale de trois heures et demie, à réserver pour une soirée du week-end.",
+      "scores": {
+        "allocinePresse": 4.3,
+        "allocineSpect": 3.9,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Le Testament d'Ann Lee",
       "year": 2025,
-      "director": "Celine Song",
-      "genre": "Comédie romantique",
-      "where": "Netflix · depuis le 2 décembre",
-      "why": "Dakota Johnson en entremetteuse new-yorkaise tiraillée entre un riche parti et son ex fauché : une comédie romantique qui parle franchement d'argent et d'amour.",
+      "director": "Mona Fastvold",
+      "genre": "Biopic, musical",
+      "where": "Disney+ · depuis le 11 décembre",
+      "why": "Amanda Seyfried incarne la fondatrice des Shakers dans un drame historique chanté et dansé, étrange et habité, signé par la coscénariste de The Brutalist.",
+      "scores": {
+        "allocinePresse": 3.3,
+        "allocineSpect": 2.8,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Bad Day",
+      "year": 2026,
+      "director": "Jake Szymanski",
+      "genre": "Comédie d'action",
+      "where": "Netflix · depuis le 11 décembre",
+      "why": "Cameron Diaz en mère débordée dont la journée tourne à la course-poursuite : une comédie d'action sans prétention pour se détendre le vendredi soir.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -22,15 +54,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Jumpers",
+      "title": "Au nom d'un autre",
       "year": 2026,
-      "director": "Daniel Chong",
-      "genre": "Animation",
-      "where": "Disney+ · depuis le 4 décembre",
-      "why": "Le dernier Pixar, où une ado transfère sa conscience dans un castor robot pour sauver la forêt : drôle, inventif et écolo, idéal en famille.",
+      "director": "Oriol Paulo",
+      "genre": "Thriller",
+      "where": "Netflix · depuis le 11 décembre",
+      "why": "Un homme se livre à la police la veille de Noël pour des meurtres qui rouvrent une vieille affaire : le maître espagnol du twist (L'Accusé) revient avec Mario Casas et Blanca Suárez.",
       "scores": {
-        "allocinePresse": 3.5,
-        "allocineSpect": 3.8,
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -38,15 +70,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Downton Abbey III : Le Grand Final",
-      "year": 2025,
-      "director": "Simon Curtis",
-      "genre": "Drame d'époque",
-      "where": "Netflix · ajouté cette semaine",
-      "why": "Les Crawley font leurs adieux dans les années 1930 : un dernier tour de château élégant et émouvant pour les fidèles de la saga.",
+      "title": "L'Homme à la Hotte",
+      "year": 2026,
+      "director": "Adam Shankman",
+      "genre": "Comédie de Noël",
+      "where": "Prime Video · depuis le 2 décembre",
+      "why": "Arnold Schwarzenegger en Père Noël qui recrute un cambrioleur (Alan Ritchson) pour récupérer sa hotte volée : un film de casse familial pour lancer les fêtes.",
       "scores": {
-        "allocinePresse": 3.1,
-        "allocineSpect": 3.7,
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -70,47 +102,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Superman",
-      "year": 2025,
-      "director": "James Gunn",
-      "genre": "Super-héros",
-      "where": "HBO Max · depuis le 9 décembre",
-      "why": "David Corenswet reprend la cape dans un film lumineux et plein d'humour, qui relance DC avec un héros sincère plutôt que torturé.",
+      "title": "Hannah et ses sœurs",
+      "year": 1986,
+      "director": "Woody Allen",
+      "genre": "Comédie dramatique",
+      "where": "Prime Video",
+      "why": "Trois sœurs new-yorkaises entre deux Thanksgivings, leurs amours et leurs doutes : un classique doux-amer, parfait pour une soirée d'hiver.",
       "scores": {
-        "allocinePresse": 3.2,
-        "allocineSpect": 3,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Obsession",
-      "year": 2026,
-      "director": "Curry Barker",
-      "genre": "Horreur",
-      "where": "Canal+",
-      "why": "Un vœu pour séduire son amie d'enfance tourne au cauchemar : le petit film d'épouvante devenu phénomène, malin et glaçant.",
-      "scores": {
-        "allocinePresse": 3.9,
-        "allocineSpect": 3.9,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Les Fils de l'homme",
-      "year": 2006,
-      "director": "Alfonso Cuarón",
-      "genre": "Science-fiction",
-      "where": "Canal+",
-      "why": "Dans un monde devenu stérile, Clive Owen escorte la première femme enceinte depuis dix-huit ans : un classique d'anticipation aux plans-séquences sidérants.",
-      "scores": {
-        "allocinePresse": 3.8,
-        "allocineSpect": 4,
+        "allocinePresse": null,
+        "allocineSpect": 3.7,
         "senscritique": null,
         "telerama": null
       }
@@ -123,7 +123,7 @@
       "director": "Ken Russell",
       "genre": "Espionnage",
       "where": "Arte.tv (gratuit) · jusqu'au 21 décembre",
-      "why": "Michael Caine retrouve l'agent Harry Palmer entre Helsinki et la Lettonie glacée : une pépite d'espionnage pop et ironique signée Ken Russell.",
+      "why": "Michael Caine retrouve l'agent Harry Palmer entre Helsinki et la Lettonie glacée : une pépite d'espionnage pop et ironique, gratuite encore dix jours.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -134,15 +134,15 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Orgueil et Préjugés",
-      "year": 2026,
-      "director": "Dolly Alderton",
-      "genre": "Romance d'époque",
-      "where": "Netflix · depuis le 3 décembre (mini-série)",
-      "why": "Emma Corrin et Jack Lowden en Lizzie et Darcy, Olivia Colman en Mrs Bennet : une relecture enjouée de Jane Austen qui divise mais se dévore en une soirée.",
+      "title": "Only Murders in the Building",
+      "year": 2021,
+      "director": "Steve Martin et John Hoffman",
+      "genre": "Comédie policière",
+      "where": "Disney+ · saison 6 (« Only Murders in London ») depuis le 8 décembre, un épisode chaque mardi",
+      "why": "Le trio Martin–Short–Gomez enquête à Londres, entouré d'Olivia Colman, David Tennant ou Meryl Streep : une saison dépaysée au casting XXL.",
       "scores": {
-        "allocinePresse": 3.8,
-        "allocineSpect": 2.7,
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -150,12 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Alice",
+      "title": "La Révolte",
       "year": 2026,
-      "director": "Tim Loane et Claire Lemaréchal",
-      "genre": "Biopic, drame",
-      "where": "HBO Max · depuis le 4 décembre (6 épisodes)",
-      "why": "Bérénice Bejo incarne Alice Guy, première cinéaste de l'histoire chez Gaumont : une reconstitution soignée qui rend justice à une pionnière oubliée.",
+      "director": "Mateusz Rakowicz et Marek Lechki",
+      "genre": "Drame carcéral",
+      "where": "Netflix · depuis le 9 décembre (6 épisodes)",
+      "why": "En 1989, les détenus d'une prison polonaise se soulèvent quand l'amnistie promise s'évanouit : une mini-série tendue, inspirée de faits réels.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
