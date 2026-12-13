@@ -1,52 +1,68 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T05:15:43Z",
-  "intro": "Dix titres à voir chez toi ce samedi 12 décembre : l'horreur virale d'Obsession sur Canal+, le chat de Flow gratuit sur Arte.tv, The Brutalist qui arrive aujourd'hui sur HBO Max et la mini-série Alice consacrée à la pionnière Alice Guy.",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:15:13Z",
+  "intro": "Dix titres à voir chez toi ce dimanche 13 décembre : Amanda Seyfried en prophétesse sur Disney+, Ballerina qui débarque sur Prime Video, The Brutalist sur HBO Max et Slumdog Millionaire gratuit sur Arte.tv.",
   "items": [
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Obsession",
-      "year": 2026,
-      "director": "Curry Barker",
-      "genre": "Horreur",
-      "where": "Canal+ · depuis le 29 novembre",
-      "why": "Le phénomène horrifique de l'année, tourné avec un budget minuscule : une spirale d'angoisse redoutablement maîtrisée, à voir lumières éteintes.",
-      "scores": {
-        "allocinePresse": 3.9,
-        "allocineSpect": 3.9,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Flow, le chat qui n'avait plus peur de l'eau",
-      "year": 2024,
-      "director": "Gints Zilbalodis",
-      "genre": "Animation",
-      "where": "Arte.tv (gratuit)",
-      "why": "Un chat et une poignée d'animaux à la dérive sur un monde englouti, sans un mot de dialogue : la merveille letton oscarisée, pour petits et grands.",
-      "scores": {
-        "allocinePresse": 4.3,
-        "allocineSpect": 4.2,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Superman",
+      "title": "Le Testament d'Ann Lee",
       "year": 2025,
-      "director": "James Gunn",
-      "genre": "Super-héros",
-      "where": "HBO Max · depuis le 9 décembre",
-      "why": "David Corenswet en Clark Kent solaire face au Lex Luthor de Nicholas Hoult : un relancement coloré et optimiste de l'univers DC.",
+      "director": "Mona Fastvold",
+      "genre": "Biopic, musical",
+      "where": "Disney+ · depuis le 11 décembre",
+      "why": "Amanda Seyfried en fondatrice des Shakers, portée par des chants et des danses extatiques : un biopic audacieux, tourné en 70 mm, qui ne ressemble à aucun autre.",
       "scores": {
-        "allocinePresse": 3.2,
-        "allocineSpect": 3,
+        "allocinePresse": 3.3,
+        "allocineSpect": 2.8,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Jumpers",
+      "year": 2026,
+      "director": "Daniel Chong",
+      "genre": "Animation",
+      "where": "Disney+ · depuis le 4 décembre",
+      "why": "Une ado transfère sa conscience dans un castor robot pour sauver un étang : le Pixar de l'année, drôle, écolo et parfait pour un dimanche en famille.",
+      "scores": {
+        "allocinePresse": 3.5,
+        "allocineSpect": 3.8,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Ballerina",
+      "year": 2025,
+      "director": "Len Wiseman",
+      "genre": "Action",
+      "where": "Prime Video · depuis le 12 décembre",
+      "why": "Ana de Armas en tueuse formée par la Ruska Roma, dans l'univers de John Wick : des chorégraphies de combat inventives, dont un final au lance-flammes.",
+      "scores": {
+        "allocinePresse": 2.8,
+        "allocineSpect": 3.6,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Bad Day",
+      "year": 2026,
+      "director": "Jake Szymanski",
+      "genre": "Comédie d'action",
+      "where": "Netflix · depuis le 11 décembre",
+      "why": "Cameron Diaz en mère célibataire dont la journée vire à la course-poursuite : une comédie d'action sans prétention, réalisée par l'homme derrière Jury Duty.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -59,7 +75,7 @@
       "director": "Brady Corbet",
       "genre": "Drame",
       "where": "HBO Max · depuis le 12 décembre",
-      "why": "Adrien Brody, oscarisé, en architecte rescapé qui bâtit son rêve américain : une fresque ample de trois heures et demie, idéale pour un samedi.",
+      "why": "Adrien Brody, oscarisé, en architecte rescapé qui bâtit son rêve américain : une fresque de trois heures et demie, idéale pour un dimanche au chaud.",
       "scores": {
         "allocinePresse": 4.3,
         "allocineSpect": 3.9,
@@ -70,31 +86,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Permafrost",
-      "year": 2026,
-      "director": "Patrik Eklund",
-      "genre": "Comédie d'action",
-      "where": "Netflix · depuis le 10 décembre",
-      "why": "Deux flics mal assortis doivent déjouer une attaque au virus en plein banquet Nobel à Stockholm : une comédie suédoise de saison, légère et enneigée.",
+      "title": "Slumdog Millionaire",
+      "year": 2008,
+      "director": "Danny Boyle",
+      "genre": "Drame",
+      "where": "Arte.tv (gratuit)",
+      "why": "Un gamin des bidonvilles de Bombay à une question de la fortune au jeu télévisé : le conte survolté aux huit Oscars, toujours aussi entraînant.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Au nom d'un autre",
-      "year": 2026,
-      "director": "Oriol Paulo",
-      "genre": "Thriller",
-      "where": "Netflix · depuis le 11 décembre",
-      "why": "Un homme se livre à la police la veille de Noël et rouvre une vieille affaire : le spécialiste espagnol du retournement de situation en terrain connu.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
+        "allocinePresse": 3.5,
+        "allocineSpect": 4.3,
         "senscritique": null,
         "telerama": null
       }
@@ -118,15 +118,31 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Orgueil et Préjugés",
+      "title": "Only Murders in London",
       "year": 2026,
-      "director": "Dolly Alderton",
-      "genre": "Romance, époque",
-      "where": "Netflix · depuis le 3 décembre (6 épisodes)",
-      "why": "Emma Corrin et Jack Lowden dans une relecture moderne de Jane Austen, avec Olivia Colman irrésistible en Mrs Bennet ; elle divise, ce qui donne envie de se faire son avis.",
+      "director": "Steve Martin et John Hoffman",
+      "genre": "Comédie policière",
+      "where": "Disney+ · saison 6 depuis le 8 décembre, un épisode chaque mardi",
+      "why": "Selena Gomez, Steve Martin et Martin Short quittent l'Arconia pour une enquête à Londres : un dépaysement qui relance le trio de podcasteurs amateurs.",
       "scores": {
-        "allocinePresse": 3.8,
-        "allocineSpect": 2.7,
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "Maxton Hall",
+      "year": 2024,
+      "director": "d'après les romans de Mona Kasten",
+      "genre": "Romance",
+      "where": "Prime Video · saison 3 (finale) depuis le 9 décembre",
+      "why": "Ruby et James vivent leur dernier chapitre : la romance allemande à succès tire sa révérence, à dévorer pour connaître enfin le dénouement.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -140,22 +156,6 @@
       "genre": "Biopic",
       "where": "HBO Max · les 6 épisodes disponibles depuis le 11 décembre",
       "why": "Bérénice Bejo ressuscite Alice Guy, première femme cinéaste de l'histoire : une mini-série en costumes qui répare un oubli injuste.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Dexter: Resurrection",
-      "year": 2025,
-      "director": "Clyde Phillips",
-      "genre": "Thriller",
-      "where": "Canal+ · saison 2 depuis le 7 décembre, deux épisodes chaque lundi",
-      "why": "Michael C. Hall retrouve son tueur en série justicier, toujours à New York avec son fils Harrison : de quoi rythmer les lundis jusqu'aux fêtes.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
