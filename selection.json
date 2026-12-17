@@ -1,8 +1,56 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T05:15:48Z",
-  "intro": "Dix titres à voir chez toi ce mercredi 16 décembre : Eddington arrive sur Prime Video, La Cage revient sur Netflix, et Le Père Noël est une ordure pour lancer les fêtes.",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T05:15:18Z",
+  "intro": "Dix titres à voir chez toi ce jeudi 17 décembre : Fjord, la Palme d'or, arrive en VOD, Dalloway débarque sur Netflix, et Arte offre Le Nom de la rose et Flow.",
   "items": [
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Fjord",
+      "year": 2026,
+      "director": "Cristian Mungiu",
+      "genre": "Drame",
+      "where": "VOD · achat depuis le 17 décembre (location dès le 21)",
+      "why": "La Palme d'or 2026 : un couple venu d'ailleurs s'installe dans un village norvégien et voit sa foi et ses enfants mis en cause. Un drame tendu, qui divise autant qu'il bouscule, avec Sebastian Stan.",
+      "scores": {
+        "allocinePresse": 4,
+        "allocineSpect": 4,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Soudain",
+      "year": 2026,
+      "director": "Ryūsuke Hamaguchi",
+      "genre": "Drame",
+      "where": "VOD · location",
+      "why": "Le cinéaste de Drive My Car tourne en France avec Virginie Efira et Tao Okamoto : un drame délicat, salué à Cannes, à savourer au calme depuis sa sortie en VOD le 10 décembre.",
+      "scores": {
+        "allocinePresse": 4.3,
+        "allocineSpect": 4.1,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Dalloway",
+      "year": 2025,
+      "director": "Yann Gozlan",
+      "genre": "Thriller, SF",
+      "where": "Netflix · depuis le 17 décembre",
+      "why": "Cécile de France en romancière installée dans une résidence connectée, dont l'assistante virtuelle (voix de Mylène Farmer) devient de plus en plus intrusive : un thriller paranoïaque sur l'IA, efficace pour une soirée frissons.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -11,7 +59,7 @@
       "director": "Ari Aster",
       "genre": "Western satirique",
       "where": "Prime Video · depuis le 16 décembre",
-      "why": "Joaquin Phoenix en shérif d'une petite ville du Nouveau-Mexique qui part en guerre contre le maire (Pedro Pascal) en plein confinement : une satire grinçante et clivante de l'Amérique des réseaux sociaux.",
+      "why": "Joaquin Phoenix en shérif d'une petite ville du Nouveau-Mexique en guerre contre le maire (Pedro Pascal) en plein confinement : une satire grinçante et clivante de l'Amérique connectée.",
       "scores": {
         "allocinePresse": 3.6,
         "allocineSpect": 3.2,
@@ -22,14 +70,14 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Valeur sentimentale",
-      "year": 2025,
-      "director": "Joachim Trier",
-      "genre": "Drame familial",
-      "where": "VOD · location",
-      "why": "Deux sœurs voient revenir leur père cinéaste, qui veut tourner un film dans la maison familiale : le Grand Prix de Cannes 2025, bouleversant et plein de finesse, porté par Renate Reinsve et Stellan Skarsgård.",
+      "title": "A History of Violence",
+      "year": 2005,
+      "director": "David Cronenberg",
+      "genre": "Thriller",
+      "where": "Netflix · depuis le 15 décembre",
+      "why": "Un patron de diner sans histoire devient un héros local… et son passé le rattrape. Viggo Mortensen dans un Cronenberg sec et brillant, un classique des années 2000 à (re)découvrir.",
       "scores": {
-        "allocinePresse": 4.1,
+        "allocinePresse": 4.4,
         "allocineSpect": 4,
         "senscritique": null,
         "telerama": null
@@ -38,31 +86,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Jumpers",
-      "year": 2026,
-      "director": "Daniel Chong",
-      "genre": "Animation",
-      "where": "Disney+ · depuis le 4 décembre",
-      "why": "Une ado transfère son esprit dans un castor-robot pour sauver une forêt : un Pixar drôle, tendre et écolo, parfait pour une soirée en famille.",
-      "scores": {
-        "allocinePresse": 3.5,
-        "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "The Brutalist",
+      "title": "Flow, le chat qui n'avait plus peur de l'eau",
       "year": 2024,
-      "director": "Brady Corbet",
-      "genre": "Drame",
-      "where": "HBO Max · depuis le 12 décembre",
-      "why": "Adrien Brody, oscarisé, en architecte rescapé qui bâtit son rêve américain : une fresque ample et exigeante pour une longue soirée d'hiver.",
+      "director": "Gints Zilbalodis",
+      "genre": "Animation",
+      "where": "Arte.tv (gratuit)",
+      "why": "Un chat noir, embarqué avec d'autres animaux sur un bateau pendant un déluge : un conte sans dialogues, beau à couper le souffle, oscarisé, à voir en famille.",
       "scores": {
         "allocinePresse": 4.3,
-        "allocineSpect": 3.9,
+        "allocineSpect": 4.2,
         "senscritique": null,
         "telerama": null
       }
@@ -70,47 +102,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Le Sucre de la vie",
-      "year": 2026,
-      "director": "Tyler Perry",
-      "genre": "Drame, feel-good",
-      "where": "Netflix · depuis le 16 décembre",
-      "why": "Taraji P. Henson en pâtissière de Chicago qui mise tout sur sa boutique, d'après une histoire vraie : une nouveauté Netflix chaleureuse, idéale à l'approche des fêtes.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Le Père Noël est une ordure",
-      "year": 1982,
-      "director": "Jean-Marie Poiré",
-      "genre": "Comédie",
-      "where": "Canal+ / Ciné+ OCS",
-      "why": "Un soir de Noël à SOS Détresse Amitié, la troupe du Splendid enchaîne les catastrophes : le classique culte à revoir chaque décembre, répliques comprises.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": 4.1,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "L'Honneur perdu de Katharina Blum",
-      "year": 1975,
-      "director": "Volker Schlöndorff, Margarethe von Trotta",
-      "genre": "Drame politique",
+      "title": "Le Nom de la rose",
+      "year": 1986,
+      "director": "Jean-Jacques Annaud",
+      "genre": "Policier historique",
       "where": "Arte.tv (gratuit)",
-      "why": "Une jeune femme sans histoire est broyée par la police et la presse à scandale après une nuit avec un suspect : une pépite du cinéma allemand des années 70, d'une actualité frappante.",
+      "why": "Sean Connery en moine-enquêteur dans une abbaye médiévale où les morts s'accumulent autour d'une bibliothèque interdite : l'adaptation d'Umberto Eco reste une enquête envoûtante pour les longues soirées d'hiver.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": 3.5,
+        "allocinePresse": 4.8,
+        "allocineSpect": 4.3,
         "senscritique": null,
         "telerama": null
       }
@@ -118,12 +118,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Orgueil et préjugés",
+      "title": "Sur une terre étrangère",
       "year": 2026,
-      "director": "Dolly Alderton",
-      "genre": "Romance, époque",
-      "where": "Netflix · mini-série depuis le 3 décembre",
-      "why": "Emma Corrin et Jack Lowden en Elizabeth et Darcy, avec Olivia Colman en Mrs Bennet : une nouvelle adaptation de Jane Austen qui divise les fans mais se dévore au coin du feu.",
+      "director": "Madhuri Shekar",
+      "genre": "Drame, romance",
+      "where": "Netflix · depuis le 17 décembre",
+      "why": "Freida Pinto et Siddharth en anciens amoureux qui se retrouvent au sein de la communauté bengalie de Cambridge : une adaptation des nouvelles de Jhumpa Lahiri, tout en émotions familiales.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -134,12 +134,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "La Cage",
-      "year": 2024,
-      "director": "Franck Gastambide",
-      "genre": "Drame sportif",
-      "where": "Netflix · saison 2 depuis le 16 décembre",
-      "why": "Retour dans l'univers du MMA avec un nouveau jeune prodige (Amine Guedja) sous la coupe de Boss : cinq épisodes nerveux, tournés au plus près des combats.",
+      "title": "Alice",
+      "year": 2026,
+      "director": "Tim Loane, Claire Lemaréchal",
+      "genre": "Biopic, époque",
+      "where": "HBO Max · mini-série, intégrale depuis le 11 décembre",
+      "why": "Bérénice Bejo incarne Alice Guy, pionnière oubliée du cinéma : six épisodes élégants sur une femme qui inventa la fiction filmée à l'aube du XXe siècle.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -150,12 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Bad Monkey",
-      "year": 2024,
-      "director": "Bill Lawrence",
-      "genre": "Comédie policière",
-      "where": "Apple TV · saison 2 depuis le 2 décembre",
-      "why": "Vince Vaughn reprend son rôle d'ex-flic bavard en Floride pour une nouvelle enquête absurde d'après Carl Hiaasen : soleil, humour noir et répliques qui fusent.",
+      "title": "Dexter: Resurrection",
+      "year": 2025,
+      "director": "Clyde Phillips",
+      "genre": "Thriller",
+      "where": "Canal+ · saison 2 depuis le 7 décembre",
+      "why": "Michael C. Hall reprend le couteau de Dexter Morgan, toujours à New York, face à deux nouveaux tueurs : un retour sombre et addictif pour les fans de la série.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
