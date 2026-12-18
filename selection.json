@@ -1,49 +1,17 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T05:15:18Z",
-  "intro": "Dix titres à voir chez toi ce jeudi 17 décembre : Fjord, la Palme d'or, arrive en VOD, Dalloway débarque sur Netflix, et Arte offre Le Nom de la rose et Flow.",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T05:16:09Z",
+  "intro": "Dix titres à voir chez toi ce vendredi 18 décembre : Ray Gunn de Brad Bird débarque sur Netflix, Coyote vs. Acme sur Paramount+ et Prime Video lance Le Conte de deux cités.",
   "items": [
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Fjord",
+      "title": "Ray Gunn",
       "year": 2026,
-      "director": "Cristian Mungiu",
-      "genre": "Drame",
-      "where": "VOD · achat depuis le 17 décembre (location dès le 21)",
-      "why": "La Palme d'or 2026 : un couple venu d'ailleurs s'installe dans un village norvégien et voit sa foi et ses enfants mis en cause. Un drame tendu, qui divise autant qu'il bouscule, avec Sebastian Stan.",
-      "scores": {
-        "allocinePresse": 4,
-        "allocineSpect": 4,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Soudain",
-      "year": 2026,
-      "director": "Ryūsuke Hamaguchi",
-      "genre": "Drame",
-      "where": "VOD · location",
-      "why": "Le cinéaste de Drive My Car tourne en France avec Virginie Efira et Tao Okamoto : un drame délicat, salué à Cannes, à savourer au calme depuis sa sortie en VOD le 10 décembre.",
-      "scores": {
-        "allocinePresse": 4.3,
-        "allocineSpect": 4.1,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Dalloway",
-      "year": 2025,
-      "director": "Yann Gozlan",
-      "genre": "Thriller, SF",
-      "where": "Netflix · depuis le 17 décembre",
-      "why": "Cécile de France en romancière installée dans une résidence connectée, dont l'assistante virtuelle (voix de Mylène Farmer) devient de plus en plus intrusive : un thriller paranoïaque sur l'IA, efficace pour une soirée frissons.",
+      "director": "Brad Bird",
+      "genre": "Animation, SF",
+      "where": "Netflix · dès le 18 décembre",
+      "why": "Le réalisateur des Indestructibles signe un polar d'animation rétrofuturiste dans une mégalopole des années 1939 rêvées : un détective, des extraterrestres et une direction artistique éblouissante, même si le récit divise.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -54,15 +22,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Eddington",
-      "year": 2025,
-      "director": "Ari Aster",
-      "genre": "Western satirique",
-      "where": "Prime Video · depuis le 16 décembre",
-      "why": "Joaquin Phoenix en shérif d'une petite ville du Nouveau-Mexique en guerre contre le maire (Pedro Pascal) en plein confinement : une satire grinçante et clivante de l'Amérique connectée.",
+      "title": "Coyote vs. Acme",
+      "year": 2026,
+      "director": "Dave Green",
+      "genre": "Comédie, animation",
+      "where": "Paramount+ · dès le 18 décembre (exclusivité)",
+      "why": "Vil Coyote attaque en justice le fabricant de ses gadgets défectueux : une comédie mi-cartoon mi-prises de vues réelles, longtemps enterrée par son studio et finalement saluée par la critique américaine.",
       "scores": {
-        "allocinePresse": 3.6,
-        "allocineSpect": 3.2,
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -70,14 +38,30 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "A History of Violence",
-      "year": 2005,
-      "director": "David Cronenberg",
-      "genre": "Thriller",
-      "where": "Netflix · depuis le 15 décembre",
-      "why": "Un patron de diner sans histoire devient un héros local… et son passé le rattrape. Viggo Mortensen dans un Cronenberg sec et brillant, un classique des années 2000 à (re)découvrir.",
+      "title": "Le Testament d'Ann Lee",
+      "year": 2025,
+      "director": "Mona Fastvold",
+      "genre": "Biopic musical",
+      "where": "Disney+ · depuis le 11 décembre",
+      "why": "Amanda Seyfried en fondatrice des Shakers, secte qui priait en dansant : un film ambitieux et habité, par la coscénariste de The Brutalist, qui ne fait pas l'unanimité mais ne ressemble à rien d'autre.",
       "scores": {
-        "allocinePresse": 4.4,
+        "allocinePresse": 3.3,
+        "allocineSpect": 2.8,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Fjord",
+      "year": 2026,
+      "director": "Cristian Mungiu",
+      "genre": "Drame",
+      "where": "VOD · achat depuis le 17 décembre (location dès le 21)",
+      "why": "La Palme d'or 2026, avec Sebastian Stan et Renate Reinsve : une famille étrangère installée en Norvège voit ses convictions et ses enfants mis en cause. Un drame tendu qui fait débat.",
+      "scores": {
+        "allocinePresse": 4,
         "allocineSpect": 4,
         "senscritique": null,
         "telerama": null
@@ -86,15 +70,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Flow, le chat qui n'avait plus peur de l'eau",
-      "year": 2024,
-      "director": "Gints Zilbalodis",
-      "genre": "Animation",
-      "where": "Arte.tv (gratuit)",
-      "why": "Un chat noir, embarqué avec d'autres animaux sur un bateau pendant un déluge : un conte sans dialogues, beau à couper le souffle, oscarisé, à voir en famille.",
+      "title": "Soudain seuls",
+      "year": 2023,
+      "director": "Thomas Bidegain",
+      "genre": "Survie, drame",
+      "where": "Netflix · depuis le 9 décembre",
+      "why": "Gilles Lellouche et Mélanie Thierry, couple en crise, se retrouvent naufragés sur une île de l'Antarctique : un survival français âpre, passé inaperçu en salle, qui mérite une seconde chance.",
       "scores": {
-        "allocinePresse": 4.3,
-        "allocineSpect": 4.2,
+        "allocinePresse": 3.4,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -102,14 +86,30 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Le Nom de la rose",
-      "year": 1986,
-      "director": "Jean-Jacques Annaud",
-      "genre": "Policier historique",
-      "where": "Arte.tv (gratuit)",
-      "why": "Sean Connery en moine-enquêteur dans une abbaye médiévale où les morts s'accumulent autour d'une bibliothèque interdite : l'adaptation d'Umberto Eco reste une enquête envoûtante pour les longues soirées d'hiver.",
+      "title": "Le Jeu",
+      "year": 2018,
+      "director": "Fred Cavayé",
+      "genre": "Comédie",
+      "where": "Prime Video · depuis le 17 décembre",
+      "why": "Un dîner entre amis où chacun pose son portable sur la table et partage messages et appels : une comédie grinçante et rythmée sur les secrets de couple, idéale entre deux repas de fêtes.",
       "scores": {
-        "allocinePresse": 4.8,
+        "allocinePresse": 3.4,
+        "allocineSpect": 3.8,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Les Sentiers de la gloire",
+      "year": 1957,
+      "director": "Stanley Kubrick",
+      "genre": "Guerre, drame",
+      "where": "Prime Video",
+      "why": "Kirk Douglas en colonel défendant ses soldats accusés de lâcheté en 1916 : le grand réquisitoire antimilitariste de Kubrick, sec et bouleversant, toujours aussi puissant.",
+      "scores": {
+        "allocinePresse": null,
         "allocineSpect": 4.3,
         "senscritique": null,
         "telerama": null
@@ -118,12 +118,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Sur une terre étrangère",
+      "title": "Le Conte de deux cités",
       "year": 2026,
-      "director": "Madhuri Shekar",
-      "genre": "Drame, romance",
-      "where": "Netflix · depuis le 17 décembre",
-      "why": "Freida Pinto et Siddharth en anciens amoureux qui se retrouvent au sein de la communauté bengalie de Cambridge : une adaptation des nouvelles de Jhumpa Lahiri, tout en émotions familiales.",
+      "director": "Daniel West",
+      "genre": "Historique",
+      "where": "Prime Video · mini-série (4 épisodes) dès le 18 décembre",
+      "why": "Kit Harington et François Civil dans une nouvelle adaptation de Dickens, entre Londres et le Paris prérévolutionnaire : un grand récit romanesque en quatre épisodes, parfait pour un week-end.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -138,7 +138,7 @@
       "year": 2026,
       "director": "Tim Loane, Claire Lemaréchal",
       "genre": "Biopic, époque",
-      "where": "HBO Max · mini-série, intégrale depuis le 11 décembre",
+      "where": "HBO Max · mini-série, intégrale disponible",
       "why": "Bérénice Bejo incarne Alice Guy, pionnière oubliée du cinéma : six épisodes élégants sur une femme qui inventa la fiction filmée à l'aube du XXe siècle.",
       "scores": {
         "allocinePresse": null,
@@ -150,12 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Dexter: Resurrection",
-      "year": 2025,
-      "director": "Clyde Phillips",
-      "genre": "Thriller",
-      "where": "Canal+ · saison 2 depuis le 7 décembre",
-      "why": "Michael C. Hall reprend le couteau de Dexter Morgan, toujours à New York, face à deux nouveaux tueurs : un retour sombre et addictif pour les fans de la série.",
+      "title": "Only Murders in the Building",
+      "year": 2021,
+      "director": "Steve Martin, John Hoffman",
+      "genre": "Comédie policière",
+      "where": "Disney+ · saison 6 (« Only Murders in London ») depuis le 8 décembre, un épisode par semaine",
+      "why": "Steve Martin, Martin Short et Selena Gomez traversent la Manche pour une nouvelle enquête londonienne : le trio de podcasteurs amateurs garde son charme et son humour pince-sans-rire.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
