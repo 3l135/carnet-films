@@ -1,8 +1,72 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T05:16:09Z",
-  "intro": "Dix titres à voir chez toi ce vendredi 18 décembre : Ray Gunn de Brad Bird débarque sur Netflix, Coyote vs. Acme sur Paramount+ et Prime Video lance Le Conte de deux cités.",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T05:15:48Z",
+  "intro": "Dix titres à voir chez toi ce samedi 19 décembre : Eddington d'Ari Aster arrive sur Prime Video, Ray Gunn brille sur Netflix et La Cage revient pour une saison 2.",
   "items": [
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Eddington",
+      "year": 2025,
+      "director": "Ari Aster",
+      "genre": "Western, satire",
+      "where": "Prime Video · depuis le 16 décembre",
+      "why": "Joaquin Phoenix en shérif et Pedro Pascal en maire s'affrontent dans une petite ville du Nouveau-Mexique en plein Covid : un néo-western grinçant et déroutant sur une Amérique fracturée.",
+      "scores": {
+        "allocinePresse": 3.6,
+        "allocineSpect": 3.2,
+        "senscritique": 6.2,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "La Fin d'Oak Street",
+      "year": 2026,
+      "director": "David Robert Mitchell",
+      "genre": "SF, aventure",
+      "where": "VOD · location depuis le 16 décembre",
+      "why": "Anne Hathaway et Ewan McGregor voient leur rue de banlieue projetée à l'ère des dinosaures : une série B singulière et mélancolique, par le réalisateur d'It Follows, plus étrange que spectaculaire.",
+      "scores": {
+        "allocinePresse": 3.2,
+        "allocineSpect": 2.8,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Materialists",
+      "year": 2025,
+      "director": "Celine Song",
+      "genre": "Comédie romantique",
+      "where": "Netflix · depuis le 2 décembre",
+      "why": "Dakota Johnson, entremetteuse new-yorkaise, hésite entre un millionnaire (Pedro Pascal) et son ex fauché (Chris Evans) : une romance qui interroge le prix de l'amour, par la réalisatrice de Past Lives.",
+      "scores": {
+        "allocinePresse": 2.9,
+        "allocineSpect": 2.7,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Bad Day",
+      "year": 2026,
+      "director": "Jake Szymanski",
+      "genre": "Comédie d'action",
+      "where": "Netflix · depuis le 11 décembre",
+      "why": "Cameron Diaz enchaîne les catastrophes au cours d'une journée infernale : une comédie d'action légère et sans prétention, numéro un sur Netflix, à voir pour l'énergie de son actrice.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -10,43 +74,11 @@
       "year": 2026,
       "director": "Brad Bird",
       "genre": "Animation, SF",
-      "where": "Netflix · dès le 18 décembre",
-      "why": "Le réalisateur des Indestructibles signe un polar d'animation rétrofuturiste dans une mégalopole des années 1939 rêvées : un détective, des extraterrestres et une direction artistique éblouissante, même si le récit divise.",
+      "where": "Netflix · depuis le 18 décembre",
+      "why": "Le polar d'animation rétrofuturiste du réalisateur des Indestructibles : un détective, des extraterrestres et une direction artistique superbe, l'événement animé de Noël.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Coyote vs. Acme",
-      "year": 2026,
-      "director": "Dave Green",
-      "genre": "Comédie, animation",
-      "where": "Paramount+ · dès le 18 décembre (exclusivité)",
-      "why": "Vil Coyote attaque en justice le fabricant de ses gadgets défectueux : une comédie mi-cartoon mi-prises de vues réelles, longtemps enterrée par son studio et finalement saluée par la critique américaine.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Le Testament d'Ann Lee",
-      "year": 2025,
-      "director": "Mona Fastvold",
-      "genre": "Biopic musical",
-      "where": "Disney+ · depuis le 11 décembre",
-      "why": "Amanda Seyfried en fondatrice des Shakers, secte qui priait en dansant : un film ambitieux et habité, par la coscénariste de The Brutalist, qui ne fait pas l'unanimité mais ne ressemble à rien d'autre.",
-      "scores": {
-        "allocinePresse": 3.3,
-        "allocineSpect": 2.8,
         "senscritique": null,
         "telerama": null
       }
@@ -59,7 +91,7 @@
       "director": "Cristian Mungiu",
       "genre": "Drame",
       "where": "VOD · achat depuis le 17 décembre (location dès le 21)",
-      "why": "La Palme d'or 2026, avec Sebastian Stan et Renate Reinsve : une famille étrangère installée en Norvège voit ses convictions et ses enfants mis en cause. Un drame tendu qui fait débat.",
+      "why": "La Palme d'or 2026 : Sebastian Stan et Renate Reinsve en couple dont les enfants deviennent l'enjeu d'un bras de fer avec les services sociaux norvégiens. Tendu et dérangeant.",
       "scores": {
         "allocinePresse": 4,
         "allocineSpect": 4,
@@ -70,47 +102,31 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Soudain seuls",
-      "year": 2023,
-      "director": "Thomas Bidegain",
-      "genre": "Survie, drame",
-      "where": "Netflix · depuis le 9 décembre",
-      "why": "Gilles Lellouche et Mélanie Thierry, couple en crise, se retrouvent naufragés sur une île de l'Antarctique : un survival français âpre, passé inaperçu en salle, qui mérite une seconde chance.",
-      "scores": {
-        "allocinePresse": 3.4,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Le Jeu",
-      "year": 2018,
-      "director": "Fred Cavayé",
-      "genre": "Comédie",
-      "where": "Prime Video · depuis le 17 décembre",
-      "why": "Un dîner entre amis où chacun pose son portable sur la table et partage messages et appels : une comédie grinçante et rythmée sur les secrets de couple, idéale entre deux repas de fêtes.",
-      "scores": {
-        "allocinePresse": 3.4,
-        "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Les Sentiers de la gloire",
-      "year": 1957,
-      "director": "Stanley Kubrick",
-      "genre": "Guerre, drame",
+      "title": "Jackie Brown",
+      "year": 1997,
+      "director": "Quentin Tarantino",
+      "genre": "Polar",
       "where": "Prime Video",
-      "why": "Kirk Douglas en colonel défendant ses soldats accusés de lâcheté en 1916 : le grand réquisitoire antimilitariste de Kubrick, sec et bouleversant, toujours aussi puissant.",
+      "why": "Pam Grier en hôtesse de l'air coincée entre la police et un trafiquant d'armes (Samuel L. Jackson) : le Tarantino le plus posé et le plus tendre, une pépite souvent sous-estimée.",
       "scores": {
         "allocinePresse": null,
-        "allocineSpect": 4.3,
+        "allocineSpect": 4,
+        "senscritique": 7.3,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Le Père Noël est une ordure",
+      "year": 1982,
+      "director": "Jean-Marie Poiré",
+      "genre": "Comédie",
+      "where": "Prime Video · version restaurée",
+      "why": "Une nuit de Noël à la permanence de SOS Détresse Amitié, avec la troupe du Splendid : le classique culte des répliques françaises, à revoir en version restaurée.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": 4.1,
         "senscritique": null,
         "telerama": null
       }
@@ -118,12 +134,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Le Conte de deux cités",
-      "year": 2026,
-      "director": "Daniel West",
-      "genre": "Historique",
-      "where": "Prime Video · mini-série (4 épisodes) dès le 18 décembre",
-      "why": "Kit Harington et François Civil dans une nouvelle adaptation de Dickens, entre Londres et le Paris prérévolutionnaire : un grand récit romanesque en quatre épisodes, parfait pour un week-end.",
+      "title": "La Cage",
+      "year": 2024,
+      "director": "Franck Gastambide",
+      "genre": "Drame sportif",
+      "where": "Netflix · saison 2 depuis le 16 décembre",
+      "why": "Retour dans le monde du MMA avec Curtis (Amine Guedja), combattant en pleine ascension rattrapé par les rivalités : une série française nerveuse et physique.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -134,28 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Alice",
-      "year": 2026,
-      "director": "Tim Loane, Claire Lemaréchal",
-      "genre": "Biopic, époque",
-      "where": "HBO Max · mini-série, intégrale disponible",
-      "why": "Bérénice Bejo incarne Alice Guy, pionnière oubliée du cinéma : six épisodes élégants sur une femme qui inventa la fiction filmée à l'aube du XXe siècle.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Only Murders in the Building",
-      "year": 2021,
-      "director": "Steve Martin, John Hoffman",
-      "genre": "Comédie policière",
-      "where": "Disney+ · saison 6 (« Only Murders in London ») depuis le 8 décembre, un épisode par semaine",
-      "why": "Steve Martin, Martin Short et Selena Gomez traversent la Manche pour une nouvelle enquête londonienne : le trio de podcasteurs amateurs garde son charme et son humour pince-sans-rire.",
+      "title": "C.B. Strike",
+      "year": 2017,
+      "director": "Tom Edge",
+      "genre": "Policier",
+      "where": "HBO Max · saison 7 (« Marée fatale ») complète depuis le 15 décembre",
+      "why": "Tom Burke et Holliday Grainger enquêtent sur une secte inquiétante, Robin s'y infiltrant : la meilleure saison pour découvrir ce duo de détectives britanniques attachant.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
