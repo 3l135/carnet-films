@@ -1,68 +1,20 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T05:15:48Z",
-  "intro": "Dix titres à voir chez toi ce samedi 19 décembre : Eddington d'Ari Aster arrive sur Prime Video, Ray Gunn brille sur Netflix et La Cage revient pour une saison 2.",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:15:42Z",
+  "intro": "Dix titres à voir chez toi ce dimanche 20 décembre : L'Odyssée de Nolan en location, Dalloway et Ray Gunn sur Netflix, Coyote vs. Acme enfin sur Paramount+.",
   "items": [
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Eddington",
-      "year": 2025,
-      "director": "Ari Aster",
-      "genre": "Western, satire",
-      "where": "Prime Video · depuis le 16 décembre",
-      "why": "Joaquin Phoenix en shérif et Pedro Pascal en maire s'affrontent dans une petite ville du Nouveau-Mexique en plein Covid : un néo-western grinçant et déroutant sur une Amérique fracturée.",
-      "scores": {
-        "allocinePresse": 3.6,
-        "allocineSpect": 3.2,
-        "senscritique": 6.2,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "La Fin d'Oak Street",
+      "title": "L'Odyssée",
       "year": 2026,
-      "director": "David Robert Mitchell",
-      "genre": "SF, aventure",
-      "where": "VOD · location depuis le 16 décembre",
-      "why": "Anne Hathaway et Ewan McGregor voient leur rue de banlieue projetée à l'ère des dinosaures : une série B singulière et mélancolique, par le réalisateur d'It Follows, plus étrange que spectaculaire.",
+      "director": "Christopher Nolan",
+      "genre": "Épopée, aventure",
+      "where": "VOD · location depuis le 2 décembre",
+      "why": "Matt Damon en Ulysse dans le retour périlleux d'Ithaque, filmé en IMAX : le grand spectacle mythologique de l'année, à voir sur le plus grand écran possible.",
       "scores": {
-        "allocinePresse": 3.2,
-        "allocineSpect": 2.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Materialists",
-      "year": 2025,
-      "director": "Celine Song",
-      "genre": "Comédie romantique",
-      "where": "Netflix · depuis le 2 décembre",
-      "why": "Dakota Johnson, entremetteuse new-yorkaise, hésite entre un millionnaire (Pedro Pascal) et son ex fauché (Chris Evans) : une romance qui interroge le prix de l'amour, par la réalisatrice de Past Lives.",
-      "scores": {
-        "allocinePresse": 2.9,
-        "allocineSpect": 2.7,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Bad Day",
-      "year": 2026,
-      "director": "Jake Szymanski",
-      "genre": "Comédie d'action",
-      "where": "Netflix · depuis le 11 décembre",
-      "why": "Cameron Diaz enchaîne les catastrophes au cours d'une journée infernale : une comédie d'action légère et sans prétention, numéro un sur Netflix, à voir pour l'énergie de son actrice.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
+        "allocinePresse": 4.1,
+        "allocineSpect": 4.3,
         "senscritique": null,
         "telerama": null
       }
@@ -75,7 +27,7 @@
       "director": "Brad Bird",
       "genre": "Animation, SF",
       "where": "Netflix · depuis le 18 décembre",
-      "why": "Le polar d'animation rétrofuturiste du réalisateur des Indestructibles : un détective, des extraterrestres et une direction artistique superbe, l'événement animé de Noël.",
+      "why": "Le polar d'animation rétrofuturiste du réalisateur des Indestructibles, projet rêvé depuis trente ans : un détective, des extraterrestres et une direction artistique superbe.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -86,15 +38,31 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Fjord",
+      "title": "Eddington",
+      "year": 2025,
+      "director": "Ari Aster",
+      "genre": "Western, satire",
+      "where": "Prime Video · depuis le 16 décembre",
+      "why": "Joaquin Phoenix en shérif et Pedro Pascal en maire s'affrontent dans une petite ville du Nouveau-Mexique en plein Covid : un néo-western grinçant sur une Amérique fracturée.",
+      "scores": {
+        "allocinePresse": 3.6,
+        "allocineSpect": 3.2,
+        "senscritique": 6.2,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Jumpers",
       "year": 2026,
-      "director": "Cristian Mungiu",
-      "genre": "Drame",
-      "where": "VOD · achat depuis le 17 décembre (location dès le 21)",
-      "why": "La Palme d'or 2026 : Sebastian Stan et Renate Reinsve en couple dont les enfants deviennent l'enjeu d'un bras de fer avec les services sociaux norvégiens. Tendu et dérangeant.",
+      "director": "Daniel Chong",
+      "genre": "Animation, comédie",
+      "where": "Disney+ · depuis le 4 décembre",
+      "why": "Une ado transfère sa conscience dans un castor robotisé pour sauver une forêt : le Pixar de l'année, drôle et écolo, idéal en famille pendant les fêtes.",
       "scores": {
-        "allocinePresse": 4,
-        "allocineSpect": 4,
+        "allocinePresse": 3.5,
+        "allocineSpect": 3.8,
         "senscritique": null,
         "telerama": null
       }
@@ -102,31 +70,63 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Jackie Brown",
-      "year": 1997,
-      "director": "Quentin Tarantino",
-      "genre": "Polar",
-      "where": "Prime Video",
-      "why": "Pam Grier en hôtesse de l'air coincée entre la police et un trafiquant d'armes (Samuel L. Jackson) : le Tarantino le plus posé et le plus tendre, une pépite souvent sous-estimée.",
+      "title": "Le Testament d'Ann Lee",
+      "year": 2025,
+      "director": "Mona Fastvold",
+      "genre": "Biopic musical",
+      "where": "Disney+ · depuis le 11 décembre",
+      "why": "Amanda Seyfried incarne la fondatrice des Shakers dans une fresque chantée et dansée au XVIIIe siècle : audacieux et singulier, par la coscénariste de The Brutalist.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": 4,
-        "senscritique": 7.3,
+        "allocinePresse": 3.3,
+        "allocineSpect": 2.8,
+        "senscritique": null,
         "telerama": null
       }
     },
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Le Père Noël est une ordure",
-      "year": 1982,
-      "director": "Jean-Marie Poiré",
-      "genre": "Comédie",
-      "where": "Prime Video · version restaurée",
-      "why": "Une nuit de Noël à la permanence de SOS Détresse Amitié, avec la troupe du Splendid : le classique culte des répliques françaises, à revoir en version restaurée.",
+      "title": "Dalloway",
+      "year": 2025,
+      "director": "Yann Gozlan",
+      "genre": "Thriller, SF",
+      "where": "Netflix · depuis le 17 décembre",
+      "why": "Cécile de France, romancière en résidence, voit son assistante virtuelle (voix de Mylène Farmer) prendre de plus en plus de place : un thriller paranoïaque sur l'IA, par le réalisateur de Boîte noire.",
       "scores": {
         "allocinePresse": null,
-        "allocineSpect": 4.1,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Coyote vs. Acme",
+      "year": 2026,
+      "director": "Dave Green",
+      "genre": "Comédie, animation",
+      "where": "Paramount+ · depuis le 18 décembre",
+      "why": "Vil Coyote attaque en justice la société qui lui vend ses gadgets défectueux : un film mi-animé mi-réel longtemps enterré par son studio, qui arrive enfin en France.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "A History of Violence",
+      "year": 2005,
+      "director": "David Cronenberg",
+      "genre": "Thriller",
+      "where": "Netflix · depuis le 15 décembre",
+      "why": "Viggo Mortensen, paisible patron de diner, voit son passé ressurgir après un acte d'héroïsme : un thriller sec et troublant, l'un des grands Cronenberg.",
+      "scores": {
+        "allocinePresse": 4.4,
+        "allocineSpect": 4,
         "senscritique": null,
         "telerama": null
       }
@@ -134,12 +134,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "La Cage",
-      "year": 2024,
-      "director": "Franck Gastambide",
-      "genre": "Drame sportif",
-      "where": "Netflix · saison 2 depuis le 16 décembre",
-      "why": "Retour dans le monde du MMA avec Curtis (Amine Guedja), combattant en pleine ascension rattrapé par les rivalités : une série française nerveuse et physique.",
+      "title": "Le Conte de deux cités",
+      "year": 2026,
+      "director": "Daniel West",
+      "genre": "Drame historique",
+      "where": "Prime Video · depuis le 18 décembre",
+      "why": "François Civil et Kit Harington entre Londres et Paris révolutionnaire dans cette nouvelle adaptation de Dickens : une mini-série en costumes pleine de rebondissements.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -150,12 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "C.B. Strike",
-      "year": 2017,
-      "director": "Tom Edge",
-      "genre": "Policier",
-      "where": "HBO Max · saison 7 (« Marée fatale ») complète depuis le 15 décembre",
-      "why": "Tom Burke et Holliday Grainger enquêtent sur une secte inquiétante, Robin s'y infiltrant : la meilleure saison pour découvrir ce duo de détectives britanniques attachant.",
+      "title": "Only Murders in the Building",
+      "year": 2021,
+      "director": "Steve Martin, John Hoffman",
+      "genre": "Comédie policière",
+      "where": "Disney+ · saison 6 (« Only Murders in London ») depuis le 8 décembre",
+      "why": "Steve Martin, Martin Short et Selena Gomez traversent l'Atlantique pour une nouvelle enquête à Londres : la comédie policière la plus douce du moment.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
