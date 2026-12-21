@@ -1,20 +1,68 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T05:15:42Z",
-  "intro": "Dix titres à voir chez toi ce dimanche 20 décembre : L'Odyssée de Nolan en location, Dalloway et Ray Gunn sur Netflix, Coyote vs. Acme enfin sur Paramount+.",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T05:15:32Z",
+  "intro": "Dix titres à voir chez toi ce lundi 21 décembre : la Palme d'or Fjord en location, Spider-Man: Brand New Day en VOD, Materialists et Downton Abbey sur Netflix, et Alice sur HBO Max.",
   "items": [
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "L'Odyssée",
+      "title": "Fjord",
       "year": 2026,
-      "director": "Christopher Nolan",
-      "genre": "Épopée, aventure",
-      "where": "VOD · location depuis le 2 décembre",
-      "why": "Matt Damon en Ulysse dans le retour périlleux d'Ithaque, filmé en IMAX : le grand spectacle mythologique de l'année, à voir sur le plus grand écran possible.",
+      "director": "Cristian Mungiu",
+      "genre": "Drame",
+      "where": "VOD · location depuis le 21 décembre",
+      "why": "Sebastian Stan dans un village norvégien où une famille très croyante se heurte aux services sociaux : la Palme d'or 2026, un drame moral tendu qui ne donne de réponse facile à personne.",
       "scores": {
-        "allocinePresse": 4.1,
-        "allocineSpect": 4.3,
+        "allocinePresse": 4,
+        "allocineSpect": 3.9,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "director": "Destin Daniel Cretton",
+      "genre": "Super-héros, action",
+      "where": "VOD · location",
+      "why": "Tom Holland reprend le costume pour un nouveau départ de Peter Parker, seul et oublié de tous : le blockbuster de l'été, très apprécié du public, à rattraper pendant les fêtes.",
+      "scores": {
+        "allocinePresse": 3.2,
+        "allocineSpect": 4.1,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Materialists",
+      "year": 2025,
+      "director": "Celine Song",
+      "genre": "Comédie romantique",
+      "where": "Netflix · depuis le 2 décembre",
+      "why": "Dakota Johnson en entremetteuse new-yorkaise tiraillée entre Pedro Pascal et Chris Evans : une comédie romantique adulte sur l'amour et l'argent, par la réalisatrice de Past Lives.",
+      "scores": {
+        "allocinePresse": 3,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Downton Abbey III : Le Grand Final",
+      "year": 2025,
+      "director": "Simon Curtis",
+      "genre": "Drame d'époque",
+      "where": "Netflix · depuis le 10 décembre",
+      "why": "Les Crawley entrent dans les années 1930 pour un dernier tour de piste : l'adieu élégant et émouvant d'une saga en costumes, parfait pour une soirée d'hiver.",
+      "scores": {
+        "allocinePresse": 3.1,
+        "allocineSpect": 3.8,
         "senscritique": null,
         "telerama": null
       }
@@ -28,6 +76,22 @@
       "genre": "Animation, SF",
       "where": "Netflix · depuis le 18 décembre",
       "why": "Le polar d'animation rétrofuturiste du réalisateur des Indestructibles, projet rêvé depuis trente ans : un détective, des extraterrestres et une direction artistique superbe.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Dalloway",
+      "year": 2025,
+      "director": "Yann Gozlan",
+      "genre": "Thriller, SF",
+      "where": "Netflix · depuis le 17 décembre",
+      "why": "Cécile de France, romancière en résidence, voit son assistante virtuelle prendre de plus en plus de place : un thriller paranoïaque sur l'IA, par le réalisateur de Boîte noire.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -54,92 +118,28 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Jumpers",
-      "year": 2026,
-      "director": "Daniel Chong",
-      "genre": "Animation, comédie",
-      "where": "Disney+ · depuis le 4 décembre",
-      "why": "Une ado transfère sa conscience dans un castor robotisé pour sauver une forêt : le Pixar de l'année, drôle et écolo, idéal en famille pendant les fêtes.",
+      "title": "La Nuit du chasseur",
+      "year": 1955,
+      "director": "Charles Laughton",
+      "genre": "Thriller, conte",
+      "where": "Prime Video",
+      "why": "Robert Mitchum en faux prêcheur lancé aux trousses de deux enfants : l'unique film de Charles Laughton, conte noir aux images inoubliables, un classique absolu.",
       "scores": {
-        "allocinePresse": 3.5,
-        "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Le Testament d'Ann Lee",
-      "year": 2025,
-      "director": "Mona Fastvold",
-      "genre": "Biopic musical",
-      "where": "Disney+ · depuis le 11 décembre",
-      "why": "Amanda Seyfried incarne la fondatrice des Shakers dans une fresque chantée et dansée au XVIIIe siècle : audacieux et singulier, par la coscénariste de The Brutalist.",
-      "scores": {
-        "allocinePresse": 3.3,
-        "allocineSpect": 2.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Dalloway",
-      "year": 2025,
-      "director": "Yann Gozlan",
-      "genre": "Thriller, SF",
-      "where": "Netflix · depuis le 17 décembre",
-      "why": "Cécile de France, romancière en résidence, voit son assistante virtuelle (voix de Mylène Farmer) prendre de plus en plus de place : un thriller paranoïaque sur l'IA, par le réalisateur de Boîte noire.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Coyote vs. Acme",
-      "year": 2026,
-      "director": "Dave Green",
-      "genre": "Comédie, animation",
-      "where": "Paramount+ · depuis le 18 décembre",
-      "why": "Vil Coyote attaque en justice la société qui lui vend ses gadgets défectueux : un film mi-animé mi-réel longtemps enterré par son studio, qui arrive enfin en France.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "A History of Violence",
-      "year": 2005,
-      "director": "David Cronenberg",
-      "genre": "Thriller",
-      "where": "Netflix · depuis le 15 décembre",
-      "why": "Viggo Mortensen, paisible patron de diner, voit son passé ressurgir après un acte d'héroïsme : un thriller sec et troublant, l'un des grands Cronenberg.",
-      "scores": {
-        "allocinePresse": 4.4,
-        "allocineSpect": 4,
-        "senscritique": null,
+        "allocinePresse": 5,
+        "allocineSpect": 4.3,
+        "senscritique": 8.1,
         "telerama": null
       }
     },
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Le Conte de deux cités",
+      "title": "Alice",
       "year": 2026,
-      "director": "Daniel West",
-      "genre": "Drame historique",
-      "where": "Prime Video · depuis le 18 décembre",
-      "why": "François Civil et Kit Harington entre Londres et Paris révolutionnaire dans cette nouvelle adaptation de Dickens : une mini-série en costumes pleine de rebondissements.",
+      "director": "Tim Loane, Claire Lemaréchal",
+      "genre": "Biopic, drame",
+      "where": "HBO Max · 6 épisodes depuis le 4 décembre",
+      "why": "Bérénice Bejo incarne Alice Guy, première femme cinéaste de l'histoire, des débuts chez Gaumont jusqu'aux États-Unis : une mini-série qui rend justice à une pionnière oubliée.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -150,12 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Only Murders in the Building",
-      "year": 2021,
-      "director": "Steve Martin, John Hoffman",
-      "genre": "Comédie policière",
-      "where": "Disney+ · saison 6 (« Only Murders in London ») depuis le 8 décembre",
-      "why": "Steve Martin, Martin Short et Selena Gomez traversent l'Atlantique pour une nouvelle enquête à Londres : la comédie policière la plus douce du moment.",
+      "title": "Fargo",
+      "year": 2014,
+      "director": "Noah Hawley",
+      "genre": "Polar, humour noir",
+      "where": "Netflix et Prime Video · saisons 1 à 5",
+      "why": "Chaque saison, une nouvelle histoire criminelle dans le Midwest enneigé, entre violence absurde et humour glacial : une anthologie brillante, idéale à dévorer pendant les vacances.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
