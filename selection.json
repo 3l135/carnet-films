@@ -1,20 +1,68 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T05:15:20Z",
-  "intro": "Dix titres à voir chez toi ce mardi 22 décembre : L'Odyssée de Nolan en location, Jumpers et Le Testament d'Ann Lee sur Disney+, Coyote vs. Acme sur Paramount+, et Le Conte de deux cités sur Prime Video.",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T05:15:52Z",
+  "intro": "Dix titres à voir chez toi ce mercredi 23 décembre : le Cliff Booth de Fincher qui arrive aujourd'hui sur Netflix, Ray Gunn de Brad Bird, Onslaught sur HBO Max, et Frisco King sur Paramount+.",
   "items": [
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "L'Odyssée",
+      "title": "Les Nouvelles Mésaventures de Cliff Booth",
       "year": 2026,
-      "director": "Christopher Nolan",
-      "genre": "Épopée, aventure",
-      "where": "VOD · location",
-      "why": "Matt Damon en Ulysse pour le retour à Ithaque le plus spectaculaire jamais filmé : le grand succès de l'été, aussi salué par la presse que par le public, à rattraper sur le plus grand écran de la maison.",
+      "director": "David Fincher",
+      "genre": "Comédie noire",
+      "where": "Netflix · depuis le 23 décembre",
+      "why": "Brad Pitt retrouve le cascadeur de Once Upon a Time… in Hollywood, cette fois dans le Hollywood des années 70, sur un scénario de Tarantino mis en scène par Fincher : l'événement du jour, à lancer dès ce soir.",
       "scores": {
-        "allocinePresse": 4.1,
-        "allocineSpect": 4.3,
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Ray Gunn",
+      "year": 2026,
+      "director": "Brad Bird",
+      "genre": "Animation, SF",
+      "where": "Netflix · depuis le 18 décembre",
+      "why": "Un détective privé dans une mégalopole rétrofuturiste façon 1939 : le projet rêvé depuis trente ans par le réalisateur des Indestructibles, un polar animé splendide visuellement, même s'il divise sur le fond.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Onslaught",
+      "year": 2026,
+      "director": "Adam Wingard",
+      "genre": "Action, horreur",
+      "where": "HBO Max · depuis le 22 décembre",
+      "why": "Des super-soldats lâchés dans un déluge de violence très années 80 : un slasher militaire nerveux et sans complexe du réalisateur de The Guest, pour une soirée défouloir loin des films de Noël.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Dalloway",
+      "year": 2025,
+      "director": "Yann Gozlan",
+      "genre": "Thriller, SF",
+      "where": "Netflix · depuis le 17 décembre",
+      "why": "Cécile de France en romancière en résidence dont l'assistante virtuelle, à la voix de Mylène Farmer, devient de plus en plus envahissante : un thriller paranoïaque sur l'IA, inégal mais intrigant.",
+      "scores": {
+        "allocinePresse": 2.7,
+        "allocineSpect": 3.4,
         "senscritique": null,
         "telerama": null
       }
@@ -38,54 +86,6 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Jumpers",
-      "year": 2026,
-      "director": "Daniel Chong",
-      "genre": "Animation",
-      "where": "Disney+",
-      "why": "Une ado transfère sa conscience dans un castor robot pour défendre sa forêt : le Pixar de l'année, drôle, tendre et franchement écolo, idéal pour une soirée en famille pendant les vacances.",
-      "scores": {
-        "allocinePresse": 3.5,
-        "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Le Testament d'Ann Lee",
-      "year": 2025,
-      "director": "Mona Fastvold",
-      "genre": "Drame musical",
-      "where": "Disney+ · depuis le 11 décembre",
-      "why": "Amanda Seyfried incarne la fondatrice des Shakers dans un drame historique ponctué de chants et de danses : un film singulier et habité, qui divise mais ne ressemble à rien d'autre.",
-      "scores": {
-        "allocinePresse": 3.3,
-        "allocineSpect": 2.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Coyote vs. Acme",
-      "year": 2026,
-      "director": "Dave Green",
-      "genre": "Comédie, animation",
-      "where": "Paramount+ · depuis le 18 décembre",
-      "why": "Vil Coyote attaque en justice la marque Acme après des années de gadgets défectueux : une comédie mi-animée mi-réelle, longtemps enterrée par son studio, qui débarque enfin en France.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
       "title": "Eddington",
       "year": 2025,
       "director": "Ari Aster",
@@ -102,31 +102,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Le Jeu",
-      "year": 2018,
-      "director": "Fred Cavayé",
-      "genre": "Comédie dramatique",
-      "where": "Prime Video · depuis le 17 décembre",
-      "why": "Un dîner entre amis où chacun pose son téléphone sur la table et accepte de tout partager : un huis clos grinçant et rythmé, porté par Bérénice Bejo, Stéphane De Groodt et Vincent Elbaz.",
+      "title": "Le Père Noël est une ordure",
+      "year": 1982,
+      "director": "Jean-Marie Poiré",
+      "genre": "Comédie",
+      "where": "Prime Video",
+      "why": "Le soir de Noël à SOS Détresse Amitié, tout part en vrille : la troupe du Splendid au sommet, un classique qu'on connaît par cœur et qu'on revoit chaque année, tout juste restauré.",
       "scores": {
-        "allocinePresse": 3.4,
-        "allocineSpect": 3.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "A History of Violence",
-      "year": 2005,
-      "director": "David Cronenberg",
-      "genre": "Thriller",
-      "where": "Netflix · depuis le 15 décembre",
-      "why": "Un paisible patron de diner devient un héros local après un braquage, jusqu'à ce que son passé le rattrape : Viggo Mortensen dans un thriller sec et troublant, l'un des sommets de Cronenberg.",
-      "scores": {
-        "allocinePresse": 4.4,
-        "allocineSpect": 4,
+        "allocinePresse": null,
+        "allocineSpect": 4.1,
         "senscritique": null,
         "telerama": null
       }
@@ -134,12 +118,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Le Conte de deux cités",
+      "title": "Frisco King",
       "year": 2026,
-      "director": "Daniel West",
-      "genre": "Drame historique",
-      "where": "Prime Video · 4 épisodes depuis le 18 décembre",
-      "why": "Kit Harington et François Civil dans une adaptation de Dickens entre Londres et Paris sous la Révolution : costumes et décors somptueux, une mini-série courte à dévorer en un week-end.",
+      "director": "Taylor Sheridan",
+      "genre": "Polar, comédie",
+      "where": "Paramount+ · depuis le 18 décembre (un épisode chaque vendredi)",
+      "why": "Samuel L. Jackson quitte La Nouvelle-Orléans pour étendre ses combines au Texas dans ce spin-off de Tulsa King : le charisme de l'acteur porte une série de gangsters légère et efficace.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -150,15 +134,31 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Only Murders in the Building",
-      "year": 2021,
-      "director": "Steve Martin, John Hoffman",
-      "genre": "Comédie, enquête",
-      "where": "Disney+ · saison 6 depuis le 8 décembre (épisode 5 ce 22 décembre)",
-      "why": "Steve Martin, Martin Short et Selena Gomez traversent la Manche pour une nouvelle enquête à Londres : le trio de podcasteurs amateurs reste aussi drôle, et les saisons précédentes sont toutes disponibles.",
+      "title": "La Cage",
+      "year": 2024,
+      "director": "Franck Gastambide",
+      "genre": "Drame sportif",
+      "where": "Netflix · saison 2 depuis le 16 décembre",
+      "why": "Le monde du MMA vu de l'intérieur, avec Amine Guedja en nouveau protégé du coach : cinq épisodes intenses et des combats filmés au plus près, à enchaîner en une soirée.",
       "scores": {
-        "allocinePresse": 3.9,
-        "allocineSpect": 4,
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "C.B. Strike",
+      "year": 2017,
+      "director": "Tom Edge",
+      "genre": "Policier",
+      "where": "HBO Max · saison 7 « Marée fatale » complète depuis le 15 décembre",
+      "why": "Le détective Cormoran Strike et son associée Robin plongent au cœur d'une secte dans cette nouvelle enquête adaptée des romans de Robert Galbraith : un polar britannique sombre et bien ficelé, désormais visible en entier.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
