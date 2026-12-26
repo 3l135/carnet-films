@@ -1,8 +1,40 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T05:15:44Z",
-  "intro": "Dix titres à voir chez toi ce vendredi de Noël : la série Harry Potter qui démarre sur HBO Max, Ray Gunn de Brad Bird et le Cliff Booth de Fincher sur Netflix, et la Palme d'or Fjord en VOD.",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:16:00Z",
+  "intro": "Dix titres à voir chez toi ce samedi : Park Chan-wook et The Drama sur Canal+, Jumpers et la saison 2 de The Lowdown sur Disney+, et le chef-d'œuvre Flow gratuit sur Arte.tv.",
   "items": [
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Aucun autre choix",
+      "year": 2025,
+      "director": "Park Chan-wook",
+      "genre": "Comédie noire",
+      "where": "Canal+ · depuis le 20 décembre",
+      "why": "Un cadre licencié décide d'éliminer un à un ses concurrents pour retrouver un poste : Park Chan-wook transforme la recherche d'emploi en satire féroce, aussi drôle que glaçante.",
+      "scores": {
+        "allocinePresse": 3.8,
+        "allocineSpect": 3.7,
+        "senscritique": 6.9,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "The Drama",
+      "year": 2026,
+      "director": "Kristoffer Borgli",
+      "genre": "Comédie dramatique",
+      "where": "Canal+ · depuis le 15 décembre",
+      "why": "Zendaya et Robert Pattinson, fiancés à quelques jours du mariage, voient tout vaciller après une révélation : une comédie grinçante et inconfortable sur ce qu'on croit savoir de l'autre.",
+      "scores": {
+        "allocinePresse": 3.3,
+        "allocineSpect": 3.4,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -11,7 +43,7 @@
       "director": "David Fincher",
       "genre": "Comédie noire",
       "where": "Netflix · depuis le 23 décembre",
-      "why": "Brad Pitt retrouve le cascadeur de Once Upon a Time… in Hollywood, sur un scénario de Tarantino mis en scène par Fincher : le gros film de ces fêtes, à lancer après le repas de Noël.",
+      "why": "Brad Pitt reprend le cascadeur d'Once Upon a Time… in Hollywood, sur un scénario de Tarantino mis en scène par Fincher : toujours le gros film des fêtes à rattraper.",
       "scores": {
         "allocinePresse": 4,
         "allocineSpect": 4,
@@ -22,15 +54,31 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Ray Gunn",
+      "title": "Jumpers",
       "year": 2026,
-      "director": "Brad Bird",
-      "genre": "Polar SF",
-      "where": "Netflix · depuis le 18 décembre",
-      "why": "Le réalisateur des Indestructibles signe un film noir d'animation rétrofuturiste où un détective privé (voix de Sam Rockwell) enquête dans une cité d'humains et d'extraterrestres : superbe à regarder, plutôt pour ados et adultes.",
+      "director": "Daniel Chong",
+      "genre": "Animation",
+      "where": "Disney+ · depuis le 4 décembre",
+      "why": "Une étudiante transfère son esprit dans un castor robot pour défendre sa forêt : le Pixar de l'année, inventif et drôle, parfait pour une séance en famille pendant les vacances.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
+        "allocinePresse": 3.5,
+        "allocineSpect": 3.8,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Le Testament d'Ann Lee",
+      "year": 2025,
+      "director": "Mona Fastvold",
+      "genre": "Drame musical",
+      "where": "Disney+ · depuis le 11 décembre",
+      "why": "Amanda Seyfried incarne la fondatrice des Shakers dans une fresque chantée et dansée au XVIIIe siècle : un film audacieux qui divise, mais qu'on n'oublie pas.",
+      "scores": {
+        "allocinePresse": 3.3,
+        "allocineSpect": 2.8,
         "senscritique": null,
         "telerama": null
       }
@@ -43,7 +91,7 @@
       "director": "Cristian Mungiu",
       "genre": "Drame",
       "where": "VOD · location depuis le 21 décembre",
-      "why": "La Palme d'or 2026 : une famille religieuse installée dans un village norvégien se heurte aux services sociaux. Un film tendu qui oppose deux visions du monde sans donner de réponse facile.",
+      "why": "La Palme d'or 2026 : une famille très croyante installée en Norvège se heurte aux services sociaux. Un film tendu qui confronte deux visions du monde sans réponse facile.",
       "scores": {
         "allocinePresse": 4,
         "allocineSpect": 3.9,
@@ -54,63 +102,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Eddington",
-      "year": 2025,
-      "director": "Ari Aster",
-      "genre": "Western, satire",
-      "where": "Prime Video · depuis le 16 décembre",
-      "why": "Joaquin Phoenix en shérif d'une petite ville du Nouveau-Mexique qui part en guerre contre le maire en plein Covid : une satire noire et déroutante de l'Amérique fracturée.",
-      "scores": {
-        "allocinePresse": 3.6,
-        "allocineSpect": 3.2,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Rembrandt",
-      "year": 2025,
-      "director": "Pierre Schoeller",
-      "genre": "Drame",
-      "where": "Netflix · depuis le 24 décembre",
-      "why": "Camille Cottin et Romain Duris, couple de physiciens du nucléaire, voient leurs certitudes vaciller devant trois toiles de Rembrandt : un drame d'idées singulier sur l'énergie, l'art et le climat.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Coyote vs. Acme",
-      "year": 2026,
-      "director": "Dave Green",
-      "genre": "Comédie, animation",
-      "where": "Paramount+ · depuis le 18 décembre",
-      "why": "Vil Coyote attaque Acme en justice pour ses gadgets défectueux : le film mi-réel mi-cartoon que Warner voulait enterrer, sauvé de justesse et devenu une jolie surprise familiale.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Le Robot sauvage",
+      "title": "Flow, le chat qui n'avait plus peur de l'eau",
       "year": 2024,
-      "director": "Chris Sanders",
+      "director": "Gints Zilbalodis",
       "genre": "Animation",
-      "where": "HBO Max",
-      "why": "Un robot échoué sur une île sauvage élève un oison orphelin : une fable DreamWorks somptueuse et émouvante, idéale pour un après-midi de Noël en famille.",
+      "where": "Arte.tv (gratuit)",
+      "why": "Un chat noir survit à une inondation sur une barque partagée avec d'autres animaux, sans un mot de dialogue : la pépite lettone oscarisée, à voir gratuitement.",
       "scores": {
-        "allocinePresse": 3.8,
-        "allocineSpect": 4.4,
+        "allocinePresse": 4.3,
+        "allocineSpect": 4.2,
         "senscritique": null,
         "telerama": null
       }
@@ -118,15 +118,31 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "A History of Violence",
-      "year": 2005,
-      "director": "David Cronenberg",
+      "title": "La Nuit du chasseur",
+      "year": 1955,
+      "director": "Charles Laughton",
       "genre": "Thriller",
-      "where": "Netflix",
-      "why": "Viggo Mortensen en patron de restaurant tranquille dont le passé ressurgit après un geste héroïque : le classique sec et implacable de Cronenberg, toujours aussi fort vingt ans après.",
+      "where": "Prime Video",
+      "why": "Robert Mitchum en faux prédicateur traquant deux enfants le long d'un fleuve : l'unique film de Laughton, conte noir et expressionniste devenu un classique absolu.",
       "scores": {
-        "allocinePresse": 4.4,
-        "allocineSpect": 4,
+        "allocinePresse": 5,
+        "allocineSpect": 4.3,
+        "senscritique": 8.1,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "The Lowdown",
+      "year": 2025,
+      "director": "Sterlin Harjo",
+      "genre": "Polar",
+      "where": "Disney+ · saison 2 depuis le 26 décembre",
+      "why": "Ethan Hawke reprend son journaliste-détective de Tulsa, cette fois aux côtés de Betty Gilpin pour retrouver un détenu disparu : un polar de l'Oklahoma drôle et mélancolique.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -138,24 +154,8 @@
       "year": 2026,
       "director": "Francesca Gardiner",
       "genre": "Fantasy",
-      "where": "HBO Max · 2 premiers épisodes le 25 décembre, puis un par semaine",
-      "why": "La nouvelle adaptation, fidèle au premier roman, avec Dominic McLaughlin en Harry : les premiers retours saluent le trio d'enfants et l'humour. Le cadeau de Noël des fans.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Fargo",
-      "year": 2014,
-      "director": "Noah Hawley",
-      "genre": "Polar noir",
-      "where": "Netflix et Prime Video · saison 5",
-      "why": "Juno Temple en mère de famille du Minnesota rattrapée par son passé et par son ex-mari, un shérif inquiétant joué par Jon Hamm : une saison 5 neigeuse, drôle et cruelle, parfaite pour les soirées d'hiver.",
+      "where": "HBO Max · 2 premiers épisodes depuis le 25 décembre, puis un par semaine",
+      "why": "La nouvelle adaptation fidèle du premier roman, avec Dominic McLaughlin en Harry : de quoi prolonger Noël en famille.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
