@@ -1,8 +1,24 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T05:15:34Z",
-  "intro": "Dix titres à voir chez toi ce lundi : la Palme d'or Fjord et L'Odyssée de Nolan en VOD, un Cronenberg culte sur Netflix et Le Mystère de la chambre jaune gratuit sur Arte.",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T05:15:26Z",
+  "intro": "Dix titres à voir chez toi ce mardi : Ray Gunn de Brad Bird sur Netflix, Aucun autre choix de Park Chan-wook sur Canal+, Le Robot sauvage sur HBO Max et un classique allemand gratuit sur Arte.",
   "items": [
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Les Nouvelles Mésaventures de Cliff Booth",
+      "year": 2026,
+      "director": "David Fincher",
+      "genre": "Comédie noire",
+      "where": "Netflix · depuis le 23 décembre",
+      "why": "Brad Pitt retrouve son cascadeur flegmatique dans un scénario de Tarantino filmé par Fincher : le gros film des fêtes, à voir avant qu'on vous le raconte.",
+      "scores": {
+        "allocinePresse": 4,
+        "allocineSpect": 4,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -11,7 +27,7 @@
       "director": "Cristian Mungiu",
       "genre": "Drame",
       "where": "VOD · location depuis le 16 décembre",
-      "why": "La Palme d'or 2026 : dans un village norvégien, une famille très croyante se heurte aux services sociaux. Mungiu filme ce choc de convictions sans jamais trancher à la place du spectateur.",
+      "why": "La Palme d'or 2026 : une famille très croyante installée en Norvège face aux services sociaux. Mungiu met les deux camps face à face et laisse au spectateur le soin de juger.",
       "scores": {
         "allocinePresse": 4,
         "allocineSpect": 3.9,
@@ -22,60 +38,12 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "L'Odyssée",
+      "title": "Ray Gunn",
       "year": 2026,
-      "director": "Christopher Nolan",
-      "genre": "Épopée, aventure",
-      "where": "VOD · location",
-      "why": "Nolan s'attaque à Homère avec Matt Damon en Ulysse : un grand spectacle mythologique, l'un des films événements de l'année, enfin à louer chez soi.",
-      "scores": {
-        "allocinePresse": 4.1,
-        "allocineSpect": 4.3,
-        "senscritique": 7.2,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Les Nouvelles Mésaventures de Cliff Booth",
-      "year": 2026,
-      "director": "David Fincher",
-      "genre": "Comédie noire",
-      "where": "Netflix · depuis le 23 décembre",
-      "why": "Brad Pitt reprend son cascadeur flegmatique, sur un scénario de Tarantino mis en scène par Fincher : le film des fêtes à ne pas laisser filer.",
-      "scores": {
-        "allocinePresse": 4,
-        "allocineSpect": 4,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Le Testament d'Ann Lee",
-      "year": 2025,
-      "director": "Mona Fastvold",
-      "genre": "Biopic, musical",
-      "where": "Disney+",
-      "why": "Amanda Seyfried incarne la fondatrice des Shakers dans un biopic chanté et dansé, audacieux et singulier, par la coscénariste de The Brutalist.",
-      "scores": {
-        "allocinePresse": 3.3,
-        "allocineSpect": 2.8,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Dalloway",
-      "year": 2025,
-      "director": "Yann Gozlan",
-      "genre": "Thriller, SF",
-      "where": "Netflix · depuis le 17 décembre",
-      "why": "Une romancière en résidence (Cécile de France) se sent épiée par l'assistante IA de son appartement, à qui Mylène Farmer prête sa voix : un huis clos paranoïaque par le réalisateur de Boîte noire.",
+      "director": "Brad Bird",
+      "genre": "Animation, polar",
+      "where": "Netflix · depuis le 18 décembre",
+      "why": "Le retour de Brad Bird : un détective privé enquête dans une métropole rétrofuturiste peuplée d'humains et d'extraterrestres. Un film noir animé d'une grande beauté visuelle, pour adultes autant que pour ados.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -86,15 +54,31 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "The Dog Stars",
-      "year": 2026,
-      "director": "Ridley Scott",
-      "genre": "SF, survie",
-      "where": "VOD · achat depuis le 23 décembre, location dès le 1er janvier",
-      "why": "Jacob Elordi en pilote survivant d'une pandémie, avec Josh Brolin et Margaret Qualley : un Ridley Scott plus contemplatif qu'à l'habitude, inégal mais beau à regarder.",
+      "title": "Aucun autre choix",
+      "year": 2025,
+      "director": "Park Chan-wook",
+      "genre": "Comédie noire, thriller",
+      "where": "Canal+ · depuis le 20 décembre",
+      "why": "Un cadre licencié décide d'éliminer ses concurrents à l'embauche : Park Chan-wook transforme la recherche d'emploi en farce cruelle et virtuose.",
       "scores": {
-        "allocinePresse": 2.7,
-        "allocineSpect": 3.2,
+        "allocinePresse": null,
+        "allocineSpect": 3.7,
+        "senscritique": 6.9,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "The Drama",
+      "year": 2026,
+      "director": "Kristoffer Borgli",
+      "genre": "Comédie dramatique",
+      "where": "Canal+ · depuis le 15 décembre",
+      "why": "Zendaya et Robert Pattinson en couple à la veille du mariage, jusqu'à ce qu'une révélation fasse tout dérailler : une comédie grinçante qui divise, idéale pour débattre après.",
+      "scores": {
+        "allocinePresse": 3.3,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -102,15 +86,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "A History of Violence",
-      "year": 2005,
-      "director": "David Cronenberg",
-      "genre": "Thriller",
-      "where": "Netflix",
-      "why": "Un patron de diner sans histoire devient un héros local après avoir abattu deux braqueurs, et son passé le rattrape : un classique sec et dérangeant avec Viggo Mortensen.",
+      "title": "Le Robot sauvage",
+      "year": 2024,
+      "director": "Chris Sanders",
+      "genre": "Animation",
+      "where": "HBO Max · depuis le 24 décembre",
+      "why": "Une robot échouée sur une île sauvage devient la mère adoptive d'un oison : un DreamWorks tendre et superbe, parfait pour une soirée en famille pendant les vacances.",
       "scores": {
-        "allocinePresse": 4.4,
-        "allocineSpect": 4,
+        "allocinePresse": 3.8,
+        "allocineSpect": 4.4,
         "senscritique": null,
         "telerama": null
       }
@@ -118,28 +102,12 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Le Mystère de la chambre jaune",
-      "year": 2003,
-      "director": "Bruno Podalydès",
-      "genre": "Comédie policière",
-      "where": "Arte.tv (gratuit) · diffusé sur Arte ce lundi à 20 h 55",
-      "why": "Denis Podalydès en Rouletabille face à une énigme en chambre close : une adaptation de Gaston Leroux pleine de fantaisie, avec Sabine Azéma et Pierre Arditi.",
-      "scores": {
-        "allocinePresse": 3.6,
-        "allocineSpect": 2.9,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Harry Potter à l'école des sorciers",
-      "year": 2026,
-      "director": "Francesca Gardiner",
-      "genre": "Fantasy",
-      "where": "HBO Max · épisode 3 dans la nuit du 3 au 4 janvier",
-      "why": "La nouvelle adaptation du premier roman, fidèle et soignée : les deux premiers épisodes sont là pour rattraper avant le troisième.",
+      "title": "L'Honneur perdu de Katharina Blum",
+      "year": 1975,
+      "director": "Volker Schlöndorff et Margarethe von Trotta",
+      "genre": "Drame politique",
+      "where": "Arte.tv (gratuit)",
+      "why": "Une jeune femme sans histoire est broyée par la police et la presse à sensation après une nuit avec un suspect : un classique du cinéma allemand, d'une actualité frappante.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -155,10 +123,42 @@
       "director": "Sterlin Harjo",
       "genre": "Polar",
       "where": "Disney+ · saison 2 depuis le 26 décembre",
-      "why": "Ethan Hawke revient en libraire-enquêteur de Tulsa, rejoint par Tommy Lee Jones : un polar néo-western drôle et mélancolique, à découvrir dès la saison 1.",
+      "why": "Ethan Hawke en libraire-enquêteur de Tulsa, rejoint cette saison par Tommy Lee Jones : un néo-western drôle et mélancolique, à prendre dès la saison 1.",
       "scores": {
         "allocinePresse": 4,
         "allocineSpect": 3.6,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "Meurtres à Åre",
+      "year": 2025,
+      "director": "d'après Viveca Sten",
+      "genre": "Polar",
+      "where": "Netflix · saison 2 depuis le 27 décembre",
+      "why": "Retour dans la station de ski suédoise pour une nouvelle enquête en six épisodes : du polar nordique enneigé, à dévorer sous un plaid.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": 3.4,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "tv",
+      "tmdbId": null,
+      "title": "The Day",
+      "year": 2026,
+      "director": "Ben Harris et Jesse O'Mahoney",
+      "genre": "Thriller",
+      "where": "Paramount+ · dès le 31 décembre",
+      "why": "Un braquage de banque vire à la prise d'otages, raconté tour à tour du côté de la négociatrice (Minnie Driver) puis de l'intérieur : un remake britannique de la série belge De Dag, construit en puzzle.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
