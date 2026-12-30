@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T05:15:26Z",
-  "intro": "Dix titres à voir chez toi ce mardi : Ray Gunn de Brad Bird sur Netflix, Aucun autre choix de Park Chan-wook sur Canal+, Le Robot sauvage sur HBO Max et un classique allemand gratuit sur Arte.",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T05:20:00Z",
+  "intro": "Dix titres à voir chez toi ce mercredi : Frankenstein de del Toro sur Netflix, Top Gun: Maverick pour le réveillon sur Disney+, Le Géant de fer sur HBO Max et une féerie de Cocteau gratuite sur Arte.",
   "items": [
     {
       "type": "movie",
@@ -11,7 +11,7 @@
       "director": "David Fincher",
       "genre": "Comédie noire",
       "where": "Netflix · depuis le 23 décembre",
-      "why": "Brad Pitt retrouve son cascadeur flegmatique dans un scénario de Tarantino filmé par Fincher : le gros film des fêtes, à voir avant qu'on vous le raconte.",
+      "why": "Brad Pitt reprend son cascadeur imperturbable dans un scénario de Tarantino mis en scène par Fincher : le gros film Netflix des fêtes, à ne pas laisser passer.",
       "scores": {
         "allocinePresse": 4,
         "allocineSpect": 4,
@@ -27,7 +27,7 @@
       "director": "Cristian Mungiu",
       "genre": "Drame",
       "where": "VOD · location depuis le 16 décembre",
-      "why": "La Palme d'or 2026 : une famille très croyante installée en Norvège face aux services sociaux. Mungiu met les deux camps face à face et laisse au spectateur le soin de juger.",
+      "why": "La Palme d'or 2026, sur une famille très croyante confrontée aux services sociaux norvégiens : un film qui refuse de trancher et laisse le débat ouvert après le générique.",
       "scores": {
         "allocinePresse": 4,
         "allocineSpect": 3.9,
@@ -38,76 +38,108 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Ray Gunn",
-      "year": 2026,
-      "director": "Brad Bird",
-      "genre": "Animation, polar",
-      "where": "Netflix · depuis le 18 décembre",
-      "why": "Le retour de Brad Bird : un détective privé enquête dans une métropole rétrofuturiste peuplée d'humains et d'extraterrestres. Un film noir animé d'une grande beauté visuelle, pour adultes autant que pour ados.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Aucun autre choix",
+      "title": "Frankenstein",
       "year": 2025,
-      "director": "Park Chan-wook",
-      "genre": "Comédie noire, thriller",
-      "where": "Canal+ · depuis le 20 décembre",
-      "why": "Un cadre licencié décide d'éliminer ses concurrents à l'embauche : Park Chan-wook transforme la recherche d'emploi en farce cruelle et virtuose.",
+      "director": "Guillermo del Toro",
+      "genre": "Fantastique, drame",
+      "where": "Netflix",
+      "why": "Del Toro signe la version gothique et flamboyante du mythe dont il rêvait depuis toujours, avec Oscar Isaac en savant obsédé et Jacob Elordi en créature bouleversante. Parfait pour une longue soirée d'hiver.",
       "scores": {
-        "allocinePresse": null,
-        "allocineSpect": 3.7,
-        "senscritique": 6.9,
+        "allocinePresse": 3.6,
+        "allocineSpect": 3.9,
+        "senscritique": null,
         "telerama": null
       }
     },
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "The Drama",
-      "year": 2026,
-      "director": "Kristoffer Borgli",
-      "genre": "Comédie dramatique",
-      "where": "Canal+ · depuis le 15 décembre",
-      "why": "Zendaya et Robert Pattinson en couple à la veille du mariage, jusqu'à ce qu'une révélation fasse tout dérailler : une comédie grinçante qui divise, idéale pour débattre après.",
+      "title": "Top Gun: Maverick",
+      "year": 2022,
+      "director": "Joseph Kosinski",
+      "genre": "Action",
+      "where": "Disney+ · dès le 31 décembre",
+      "why": "Tom Cruise remonte dans le cockpit pour une suite qui surpasse l'original : des séquences aériennes tournées pour de vrai et une efficacité de grand spectacle, idéal pour le soir du réveillon.",
       "scores": {
-        "allocinePresse": 3.3,
+        "allocinePresse": 3.7,
+        "allocineSpect": 4.3,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Le Géant de fer",
+      "year": 1999,
+      "director": "Brad Bird",
+      "genre": "Animation",
+      "where": "HBO Max · depuis le 27 décembre",
+      "why": "Avant Les Indestructibles et Ray Gunn, Brad Bird racontait l'amitié d'un gamin et d'un robot venu de l'espace en pleine guerre froide : un classique de l'animation, drôle et déchirant, à partager en famille.",
+      "scores": {
+        "allocinePresse": 4,
+        "allocineSpect": 4.2,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "La Belle et la Bête",
+      "year": 1946,
+      "director": "Jean Cocteau",
+      "genre": "Conte, fantastique",
+      "where": "Arte.tv (gratuit)",
+      "why": "Les candélabres tenus par des bras vivants, Jean Marais sous le masque de la Bête : la féerie de Cocteau n'a rien perdu de sa magie et se regarde gratuitement pendant les vacances.",
+      "scores": {
+        "allocinePresse": 5,
+        "allocineSpect": 4.1,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Les Amours d'Anaïs",
+      "year": 2021,
+      "director": "Charline Bourgeois-Tacquet",
+      "genre": "Comédie romantique",
+      "where": "Arte.tv (gratuit)",
+      "why": "Anaïs Demoustier, tornade de trentenaire fauchée et débordée, tombe amoureuse d'une écrivaine jouée par Valeria Bruni Tedeschi : une comédie sentimentale vive et lumineuse, la pépite discrète du jour.",
+      "scores": {
+        "allocinePresse": null,
         "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
     },
     {
-      "type": "movie",
+      "type": "tv",
       "tmdbId": null,
-      "title": "Le Robot sauvage",
-      "year": 2024,
-      "director": "Chris Sanders",
-      "genre": "Animation",
-      "where": "HBO Max · depuis le 24 décembre",
-      "why": "Une robot échouée sur une île sauvage devient la mère adoptive d'un oison : un DreamWorks tendre et superbe, parfait pour une soirée en famille pendant les vacances.",
+      "title": "Harry Potter à l'école des sorciers",
+      "year": 2026,
+      "director": "Francesca Gardiner",
+      "genre": "Fantasy",
+      "where": "HBO Max · épisode 3 le 4 janvier",
+      "why": "La nouvelle adaptation au long cours des romans, un livre par saison : les deux premiers épisodes divisent la critique, de quoi se faire son propre avis avant la suite lundi.",
       "scores": {
-        "allocinePresse": 3.8,
-        "allocineSpect": 4.4,
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
     },
     {
-      "type": "movie",
+      "type": "tv",
       "tmdbId": null,
-      "title": "L'Honneur perdu de Katharina Blum",
-      "year": 1975,
-      "director": "Volker Schlöndorff et Margarethe von Trotta",
-      "genre": "Drame politique",
-      "where": "Arte.tv (gratuit)",
-      "why": "Une jeune femme sans histoire est broyée par la police et la presse à sensation après une nuit avec un suspect : un classique du cinéma allemand, d'une actualité frappante.",
+      "title": "Le Jumeau",
+      "year": 2027,
+      "director": "Jeremy Lovering",
+      "genre": "Thriller",
+      "where": "Netflix · dès le 1er janvier",
+      "why": "Jamie Dornan joue deux frères jumeaux face à Mackenzie Davis, piégée dans un engrenage de mensonges après un accident mortel : six épisodes de suspense pour commencer l'année.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -123,42 +155,10 @@
       "director": "Sterlin Harjo",
       "genre": "Polar",
       "where": "Disney+ · saison 2 depuis le 26 décembre",
-      "why": "Ethan Hawke en libraire-enquêteur de Tulsa, rejoint cette saison par Tommy Lee Jones : un néo-western drôle et mélancolique, à prendre dès la saison 1.",
+      "why": "Ethan Hawke en libraire-fouineur de Tulsa, épaulé cette saison par Tommy Lee Jones : un néo-western ironique et mélancolique, à rattraper depuis le début.",
       "scores": {
         "allocinePresse": 4,
         "allocineSpect": 3.6,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Meurtres à Åre",
-      "year": 2025,
-      "director": "d'après Viveca Sten",
-      "genre": "Polar",
-      "where": "Netflix · saison 2 depuis le 27 décembre",
-      "why": "Retour dans la station de ski suédoise pour une nouvelle enquête en six épisodes : du polar nordique enneigé, à dévorer sous un plaid.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": 3.4,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "The Day",
-      "year": 2026,
-      "director": "Ben Harris et Jesse O'Mahoney",
-      "genre": "Thriller",
-      "where": "Paramount+ · dès le 31 décembre",
-      "why": "Un braquage de banque vire à la prise d'otages, raconté tour à tour du côté de la négociatrice (Minnie Driver) puis de l'intérieur : un remake britannique de la série belge De Dag, construit en puzzle.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
