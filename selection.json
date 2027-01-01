@@ -1,8 +1,40 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T05:15:38Z",
-  "intro": "Dix titres à voir chez toi pour le réveillon : Top Gun: Maverick et Il faut sauver le soldat Ryan arrivent sur Disney+, The Day démarre sur Paramount+ et un Podalydès malicieux t'attend gratuitement sur Arte.",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T05:16:18Z",
+  "intro": "Dix titres à voir chez toi pour ce 1er janvier : L'Odyssée et Fjord à louer en VOD, Soul débarque sur Netflix et Arte offre gratuitement La Belle et la Bête de Cocteau.",
   "items": [
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "L'Odyssée",
+      "year": 2026,
+      "director": "Christopher Nolan",
+      "genre": "Épopée, aventure",
+      "where": "VOD · location",
+      "why": "Matt Damon en Ulysse dans le retour épique vers Ithaque, filmé en Imax par Nolan : le grand spectacle de l'année 2026, à louer pour un premier de l'an sur grand écran de salon.",
+      "scores": {
+        "allocinePresse": 4.1,
+        "allocineSpect": 4.3,
+        "senscritique": 7.2,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Fjord",
+      "year": 2026,
+      "director": "Cristian Mungiu",
+      "genre": "Drame",
+      "where": "VOD · location",
+      "why": "La Palme d'or 2026 : une famille religieuse installée dans un village norvégien se heurte aux services sociaux. Mungiu met face à face deux visions du monde sans jamais trancher à la place du spectateur.",
+      "scores": {
+        "allocinePresse": 4,
+        "allocineSpect": 3.9,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
     {
       "type": "movie",
       "tmdbId": null,
@@ -11,7 +43,7 @@
       "director": "David Fincher",
       "genre": "Comédie noire",
       "where": "Netflix · depuis le 23 décembre",
-      "why": "Brad Pitt retrouve son cascadeur flegmatique dans un scénario de Tarantino filmé par Fincher : l'événement Netflix de ces fêtes, idéal pour lancer la soirée.",
+      "why": "Brad Pitt retrouve son cascadeur flegmatique dans un scénario de Tarantino mis en scène par Fincher : toujours l'événement Netflix de ces fêtes.",
       "scores": {
         "allocinePresse": 4,
         "allocineSpect": 4,
@@ -22,15 +54,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Top Gun: Maverick",
-      "year": 2022,
-      "director": "Joseph Kosinski",
-      "genre": "Action",
-      "where": "Disney+ · depuis le 31 décembre",
-      "why": "Arrivé sur Disney+ ce jour même : des combats aériens tournés en vrai et un Tom Cruise au sommet de sa forme, le grand spectacle parfait pour attendre minuit.",
+      "title": "Spider-Man : Brand New Day",
+      "year": 2026,
+      "director": "Destin Daniel Cretton",
+      "genre": "Super-héros",
+      "where": "VOD · achat et location",
+      "why": "Tom Holland reprend le costume pour un nouveau départ de Peter Parker, oublié de tous : un Marvel plus intime que d'habitude, que le public a nettement préféré à la presse.",
       "scores": {
-        "allocinePresse": 3.7,
-        "allocineSpect": 4.3,
+        "allocinePresse": 3.2,
+        "allocineSpect": 4.1,
         "senscritique": null,
         "telerama": null
       }
@@ -38,12 +70,28 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Coyote vs. Acme",
-      "year": 2026,
-      "director": "Dave Green",
-      "genre": "Comédie, animation",
-      "where": "Paramount+ · depuis le 18 décembre",
-      "why": "Vil Coyote attaque enfin Acme en justice pour ses gadgets défectueux, avec John Cena et Will Forte : un hybride prises de vues réelles et cartoon miraculeusement sauvé de l'oubli, drôle pour toute la famille.",
+      "title": "Soul",
+      "year": 2020,
+      "director": "Pete Docter",
+      "genre": "Animation",
+      "where": "Netflix · dès le 1er janvier",
+      "why": "Un prof de musique passionné de jazz se retrouve dans l'au-delà juste avant le concert de sa vie : un Pixar tendre et profond sur ce qui donne du sens à une vie, parfait pour commencer l'année.",
+      "scores": {
+        "allocinePresse": 4.3,
+        "allocineSpect": 4.2,
+        "senscritique": 7.4,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Jack Reacher",
+      "year": 2012,
+      "director": "Christopher McQuarrie",
+      "genre": "Thriller, action",
+      "where": "Disney+ · depuis le 31 décembre",
+      "why": "Tom Cruise en enquêteur solitaire qui démonte une affaire de tireur d'élite à Pittsburgh : un polar sec et efficace, avec une poursuite en voiture à l'ancienne.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -54,63 +102,31 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "L'Inconnue",
-      "year": 2026,
-      "director": "Arthur Harari",
-      "genre": "Thriller fantastique",
-      "where": "VOD · achat et location depuis le 24 décembre",
-      "why": "Un homme se réveille dans le corps d'une femme jouée par Léa Seydoux : Harari en tire un thriller troublant sur l'identité et le regard, qui divise mais ne laisse pas indifférent.",
-      "scores": {
-        "allocinePresse": 3.6,
-        "allocineSpect": 2.7,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "The Dog Stars",
-      "year": 2026,
-      "director": "Ridley Scott",
-      "genre": "SF, survie",
-      "where": "VOD · achat (location dès le 1er janvier)",
-      "why": "Jacob Elordi en pilote solitaire après une pandémie, aux côtés de Josh Brolin : un Ridley Scott plus contemplatif qu'à l'habitude, inégal mais beau à regarder.",
-      "scores": {
-        "allocinePresse": 2.7,
-        "allocineSpect": 3.2,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Il faut sauver le soldat Ryan",
-      "year": 1998,
-      "director": "Steven Spielberg",
-      "genre": "Guerre",
-      "where": "Disney+ · depuis le 31 décembre",
-      "why": "Le classique de Spielberg rejoint Disney+ : l'ouverture d'Omaha Beach reste l'une des séquences de guerre les plus saisissantes jamais tournées, portée par Tom Hanks.",
-      "scores": {
-        "allocinePresse": 3,
-        "allocineSpect": 4.4,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Le Mystère de la chambre jaune",
-      "year": 2003,
-      "director": "Bruno Podalydès",
-      "genre": "Comédie policière",
+      "title": "La Belle et la Bête",
+      "year": 1946,
+      "director": "Jean Cocteau",
+      "genre": "Conte, fantastique",
       "where": "Arte.tv (gratuit)",
-      "why": "Denis Podalydès en Rouletabille face à une énigme de chambre close : Gaston Leroux revu avec une fantaisie très personnelle, la pépite gratuite et légère du jour.",
+      "why": "Le classique de Cocteau avec Jean Marais et Josette Day : bras porteurs de chandeliers et château enchanté, une magie artisanale qui n'a pas pris une ride.",
       "scores": {
-        "allocinePresse": 3.6,
-        "allocineSpect": 2.9,
+        "allocinePresse": 5,
+        "allocineSpect": 4.1,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Les Amours d'Anaïs",
+      "year": 2021,
+      "director": "Charline Bourgeois-Tacquet",
+      "genre": "Comédie romantique",
+      "where": "Arte.tv (gratuit)",
+      "why": "Anaïs Demoustier, tourbillon de trentenaire, tombe sous le charme d'une romancière jouée par Valeria Bruni Tedeschi : une comédie vive et lumineuse, la pépite gratuite du jour.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
         "senscritique": null,
         "telerama": null
       }
@@ -122,8 +138,8 @@
       "year": 2027,
       "director": "Jeremy Lovering",
       "genre": "Thriller",
-      "where": "Netflix · dès le 1er janvier",
-      "why": "Jamie Dornan dans le double rôle de deux jumeaux face à Mackenzie Davis, prise dans une spirale de mensonges : six épisodes en ligne d'un bloc pour le premier jour de l'an.",
+      "where": "Netflix · depuis le 1er janvier",
+      "why": "Jamie Dornan dans le double rôle de deux jumeaux, face à Mackenzie Davis prise dans leurs mensonges : six épisodes en ligne d'un coup pour ce premier jour de l'année.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -134,31 +150,15 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "The Day",
+      "title": "Harry Potter",
       "year": 2026,
-      "director": "Ben Harris et Jesse O'Mahoney",
-      "genre": "Thriller",
-      "where": "Paramount+ · 4 épisodes sur 8 depuis le 31 décembre",
-      "why": "Un braquage qui tourne au siège en une seule journée, vu à la fois du côté de la négociatrice jouée par Minnie Driver et de l'intérieur de la banque : remake britannique tendu d'une série belge.",
+      "director": "Francesca Gardiner",
+      "genre": "Fantasy",
+      "where": "HBO Max · épisodes 1 et 2 depuis le 25 décembre (épisode 3 le 4 janvier)",
+      "why": "La nouvelle adaptation en série, un livre par saison, avec un jeune casting inédit : l'occasion de rattraper les deux premiers épisodes avant la suite lundi.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "tv",
-      "tmdbId": null,
-      "title": "Meurtres à Åre",
-      "year": 2025,
-      "director": "Joakim Eliasson, Johan Lundin",
-      "genre": "Polar",
-      "where": "Netflix · saison 2 depuis le 27 décembre",
-      "why": "Retour dans la station de ski suédoise pour deux morts suspectes à l'approche de Noël : du polar nordique enneigé, parfait pour les longues soirées d'hiver.",
-      "scores": {
-        "allocinePresse": null,
-        "allocineSpect": 3.4,
         "senscritique": null,
         "telerama": null
       }
