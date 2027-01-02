@@ -1,21 +1,21 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T05:16:18Z",
-  "intro": "Dix titres à voir chez toi pour ce 1er janvier : L'Odyssée et Fjord à louer en VOD, Soul débarque sur Netflix et Arte offre gratuitement La Belle et la Bête de Cocteau.",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T05:16:00Z",
+  "intro": "Dix titres à voir chez toi ce 2 janvier : Top Gun : Maverick sur Disney+, In the Mood for Love sur Canal+ et l'intégrale de Masters of Sex offerte par Arte.",
   "items": [
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "L'Odyssée",
+      "title": "Les Nouvelles Mésaventures de Cliff Booth",
       "year": 2026,
-      "director": "Christopher Nolan",
-      "genre": "Épopée, aventure",
-      "where": "VOD · location",
-      "why": "Matt Damon en Ulysse dans le retour épique vers Ithaque, filmé en Imax par Nolan : le grand spectacle de l'année 2026, à louer pour un premier de l'an sur grand écran de salon.",
+      "director": "David Fincher",
+      "genre": "Comédie noire",
+      "where": "Netflix · depuis le 23 décembre",
+      "why": "Brad Pitt reprend son cascadeur flegmatique dans un scénario de Tarantino filmé par Fincher : l'événement Netflix des fêtes, à ne pas laisser filer.",
       "scores": {
-        "allocinePresse": 4.1,
-        "allocineSpect": 4.3,
-        "senscritique": 7.2,
+        "allocinePresse": 4,
+        "allocineSpect": 4,
+        "senscritique": null,
         "telerama": null
       }
     },
@@ -27,7 +27,7 @@
       "director": "Cristian Mungiu",
       "genre": "Drame",
       "where": "VOD · location",
-      "why": "La Palme d'or 2026 : une famille religieuse installée dans un village norvégien se heurte aux services sociaux. Mungiu met face à face deux visions du monde sans jamais trancher à la place du spectateur.",
+      "why": "La Palme d'or 2026 : une famille très croyante installée en Norvège face aux services sociaux. Un affrontement de valeurs que Mungiu filme sans jamais juger à notre place.",
       "scores": {
         "allocinePresse": 4,
         "allocineSpect": 3.9,
@@ -38,60 +38,28 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Les Nouvelles Mésaventures de Cliff Booth",
-      "year": 2026,
-      "director": "David Fincher",
-      "genre": "Comédie noire",
-      "where": "Netflix · depuis le 23 décembre",
-      "why": "Brad Pitt retrouve son cascadeur flegmatique dans un scénario de Tarantino mis en scène par Fincher : toujours l'événement Netflix de ces fêtes.",
-      "scores": {
-        "allocinePresse": 4,
-        "allocineSpect": 4,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Spider-Man : Brand New Day",
-      "year": 2026,
-      "director": "Destin Daniel Cretton",
-      "genre": "Super-héros",
-      "where": "VOD · achat et location",
-      "why": "Tom Holland reprend le costume pour un nouveau départ de Peter Parker, oublié de tous : un Marvel plus intime que d'habitude, que le public a nettement préféré à la presse.",
-      "scores": {
-        "allocinePresse": 3.2,
-        "allocineSpect": 4.1,
-        "senscritique": null,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Soul",
-      "year": 2020,
-      "director": "Pete Docter",
-      "genre": "Animation",
-      "where": "Netflix · dès le 1er janvier",
-      "why": "Un prof de musique passionné de jazz se retrouve dans l'au-delà juste avant le concert de sa vie : un Pixar tendre et profond sur ce qui donne du sens à une vie, parfait pour commencer l'année.",
-      "scores": {
-        "allocinePresse": 4.3,
-        "allocineSpect": 4.2,
-        "senscritique": 7.4,
-        "telerama": null
-      }
-    },
-    {
-      "type": "movie",
-      "tmdbId": null,
-      "title": "Jack Reacher",
-      "year": 2012,
-      "director": "Christopher McQuarrie",
-      "genre": "Thriller, action",
+      "title": "Top Gun : Maverick",
+      "year": 2022,
+      "director": "Joseph Kosinski",
+      "genre": "Action",
       "where": "Disney+ · depuis le 31 décembre",
-      "why": "Tom Cruise en enquêteur solitaire qui démonte une affaire de tireur d'élite à Pittsburgh : un polar sec et efficace, avec une poursuite en voiture à l'ancienne.",
+      "why": "Tom Cruise remonte dans le cockpit pour former une nouvelle génération de pilotes : des scènes aériennes tournées pour de vrai, un blockbuster généreux qui tient toutes ses promesses.",
+      "scores": {
+        "allocinePresse": 3.7,
+        "allocineSpect": 4.3,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "A Big Bold Beautiful Journey",
+      "year": 2025,
+      "director": "Kogonada",
+      "genre": "Romance, fantastique",
+      "where": "Netflix · depuis le 1er janvier",
+      "why": "Margot Robbie et Colin Farrell, deux inconnus qui traversent des portes magiques menant à leurs souvenirs : une romance rêveuse et mélancolique, idéale pour un samedi soir tranquille.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -102,15 +70,15 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "La Belle et la Bête",
-      "year": 1946,
-      "director": "Jean Cocteau",
-      "genre": "Conte, fantastique",
-      "where": "Arte.tv (gratuit)",
-      "why": "Le classique de Cocteau avec Jean Marais et Josette Day : bras porteurs de chandeliers et château enchanté, une magie artisanale qui n'a pas pris une ride.",
+      "title": "Alien: Romulus",
+      "year": 2024,
+      "director": "Fede Álvarez",
+      "genre": "Science-fiction, horreur",
+      "where": "Prime Video",
+      "why": "De jeunes colons pillent une station spatiale abandonnée et réveillent ce qu'il ne fallait pas : un retour à l'angoisse claustrophobe du premier Alien, très efficace.",
       "scores": {
-        "allocinePresse": 5,
-        "allocineSpect": 4.1,
+        "allocinePresse": 3.4,
+        "allocineSpect": 3.6,
         "senscritique": null,
         "telerama": null
       }
@@ -118,12 +86,44 @@
     {
       "type": "movie",
       "tmdbId": null,
-      "title": "Les Amours d'Anaïs",
-      "year": 2021,
-      "director": "Charline Bourgeois-Tacquet",
-      "genre": "Comédie romantique",
+      "title": "In the Mood for Love",
+      "year": 2000,
+      "director": "Wong Kar-wai",
+      "genre": "Romance, drame",
+      "where": "Canal+",
+      "why": "Deux voisins du Hong Kong des années 1960 découvrent que leurs conjoints les trompent ensemble : le classique absolu de Wong Kar-wai, tout en regards, robes et ralentis.",
+      "scores": {
+        "allocinePresse": 4.6,
+        "allocineSpect": 4.2,
+        "senscritique": null,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "Anna Karénine",
+      "year": 2012,
+      "director": "Joe Wright",
+      "genre": "Drame, romance",
       "where": "Arte.tv (gratuit)",
-      "why": "Anaïs Demoustier, tourbillon de trentenaire, tombe sous le charme d'une romancière jouée par Valeria Bruni Tedeschi : une comédie vive et lumineuse, la pépite gratuite du jour.",
+      "why": "Keira Knightley dans le roman de Tolstoï, mis en scène comme une pièce de théâtre où les décors se transforment à vue : une adaptation audacieuse et somptueuse.",
+      "scores": {
+        "allocinePresse": null,
+        "allocineSpect": null,
+        "senscritique": 6.3,
+        "telerama": null
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": null,
+      "title": "The Wave",
+      "year": 2015,
+      "director": "Roar Uthaug",
+      "genre": "Catastrophe",
+      "where": "Netflix · depuis le 30 décembre",
+      "why": "Dans un fjord norvégien, un géologue sent que la montagne va s'effondrer et provoquer un tsunami : la pépite méconnue du jour, un film catastrophe tendu et crédible.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -139,7 +139,7 @@
       "director": "Jeremy Lovering",
       "genre": "Thriller",
       "where": "Netflix · depuis le 1er janvier",
-      "why": "Jamie Dornan dans le double rôle de deux jumeaux, face à Mackenzie Davis prise dans leurs mensonges : six épisodes en ligne d'un coup pour ce premier jour de l'année.",
+      "why": "Jamie Dornan joue deux jumeaux, et Mackenzie Davis se retrouve prise dans leurs mensonges : six épisodes à enchaîner ce week-end.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
@@ -150,12 +150,12 @@
     {
       "type": "tv",
       "tmdbId": null,
-      "title": "Harry Potter",
-      "year": 2026,
-      "director": "Francesca Gardiner",
-      "genre": "Fantasy",
-      "where": "HBO Max · épisodes 1 et 2 depuis le 25 décembre (épisode 3 le 4 janvier)",
-      "why": "La nouvelle adaptation en série, un livre par saison, avec un jeune casting inédit : l'occasion de rattraper les deux premiers épisodes avant la suite lundi.",
+      "title": "Masters of Sex",
+      "year": 2013,
+      "director": "Michelle Ashford",
+      "genre": "Drame historique",
+      "where": "Arte.tv (gratuit) · saisons 1 à 4",
+      "why": "Michael Sheen et Lizzy Caplan en pionniers de l'étude scientifique de la sexualité dans l'Amérique des années 1950 : une série intelligente et pleine d'humour, disponible en intégrale.",
       "scores": {
         "allocinePresse": null,
         "allocineSpect": null,
